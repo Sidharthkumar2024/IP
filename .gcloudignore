@@ -1,0 +1,12 @@
+**
+!.gcloudignore
+!.dockerignore
+!Dockerfile
+!package.json
+!build.mjs
+!server.mjs
+!index.html
+!styles.css
+!app.js
+!public
+!public/**

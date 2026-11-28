@@ -1,0 +1,180 @@
+{
+  "generator": "built-in image_gen.imagegen",
+  "editScope": "Front figure isolation and subtle illustrated studio backdrop; full output encoded to WebP without raster cropping or resizing.",
+  "products": [
+    {
+      "id": "ocean-01",
+      "source": "assets/products/backgrounds/ocean-01-front.webp",
+      "workspacePath": "public/assets/products/backgrounds/ocean-01-front.webp",
+      "backdropColor": "#e9f1ef",
+      "prompt": "Use case: precise-object-edit. Asset type: a single front fashion illustration with a subtle studio background for a portfolio website.\nInput image is the edit target, a paired front/back design sheet. Select ONLY the LEFT FRONT figure. Remove the RIGHT REAR figure entirely.\nKeep the selected LEFT girl, face, hair, age, body proportions, pose, complete outfit silhouette, drape, seams, motifs, exact navy/blue/aqua/seafoam colours, hands, socks and sneakers faithful to the input. Retain the same watercolor-and-pencil fashion illustration style. Change only the surrounding backdrop and framing needed to isolate that front figure. Do not redesign, photorealize, age up, add details or cover any garment.\nOutput exactly ONE full-body FRONT girl, centered on a portrait 3:4 canvas, ideally 1200 x 1600. Her complete head, both hands, all garment edges, full hems and both shoes must remain visible, with generous 8-10 percent clear margins above/below and comfortable side margins.\nBackground: an elegant very pale seafoam/pale-aqua illustrated studio backdrop, colour direction #e9f1ef. Use a soft watercolor curved studio wall and a quiet abstract marine-toned wash, fading gently into a light studio floor. A soft illustrated contact shadow grounds the shoes. Keep the background restrained, low contrast and harmonious, so every outfit edge remains easy to see.\nNo literal underwater scene, water surface, fish, shells, coral objects, props, furniture, pedestal or extra decoration. No other people, ghost rear figure, stray limb, garment fragments, labels, text, borders, logo or watermark.\nSubject identification only: LEFT front subject: messy updo, ruffled asymmetrical wrap top and short blue/seafoam layered wrap skirt with navy waist sash.",
+      "referenceImage": "public/assets/products/ocean-01-sheet.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": {
+        "singleFrontFigure": true,
+        "rearFigureRemoved": true,
+        "completeHeadHandsSneakers": true,
+        "completeGarmentAndHem": true,
+        "matchingOutfitMotifsColours": true,
+        "watercolourPencilStylePreserved": true,
+        "paleAquaStudioBackdrop": true,
+        "softContactShadow": true,
+        "noObjectsTextOrExtraPeople": true
+      },
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "bytes": 129026
+    },
+    {
+      "id": "ocean-02",
+      "source": "assets/products/backgrounds/ocean-02-front.webp",
+      "workspacePath": "public/assets/products/backgrounds/ocean-02-front.webp",
+      "backdropColor": "#e9f1ef",
+      "prompt": "Use case: precise-object-edit. Asset type: a single front fashion illustration with a subtle studio background for a portfolio website.\nInput image is the edit target, a paired front/back design sheet. Select ONLY the LEFT FRONT figure. Remove the RIGHT REAR figure entirely.\nKeep the selected LEFT girl, face, hair, age, body proportions, pose, complete outfit silhouette, drape, seams, motifs, exact navy/blue/aqua/seafoam colours, hands, socks and sneakers faithful to the input. Retain the same watercolor-and-pencil fashion illustration style. Change only the surrounding backdrop and framing needed to isolate that front figure. Do not redesign, photorealize, age up, add details or cover any garment.\nOutput exactly ONE full-body FRONT girl, centered on a portrait 3:4 canvas, ideally 1200 x 1600. Her complete head, both hands, all garment edges, full hems and both shoes must remain visible, with generous 8-10 percent clear margins above/below and comfortable side margins.\nBackground: an elegant very pale seafoam/pale-aqua illustrated studio backdrop, colour direction #e9f1ef. Use a soft watercolor curved studio wall and a quiet abstract marine-toned wash, fading gently into a light studio floor. A soft illustrated contact shadow grounds the shoes. Keep the background restrained, low contrast and harmonious, so every outfit edge remains easy to see.\nNo literal underwater scene, water surface, fish, shells, coral objects, props, furniture, pedestal or extra decoration. No other people, ghost rear figure, stray limb, garment fragments, labels, text, borders, logo or watermark.\nSubject identification only: LEFT front subject: messy high bun, short navy cap-sleeve top with curved aqua botanical panel, slate sea-green balloon trousers with pockets and gathered ankles.",
+      "referenceImage": "public/assets/products/ocean-02-sheet.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": {
+        "singleFrontFigure": true,
+        "rearFigureRemoved": true,
+        "completeHeadHandsSneakers": true,
+        "completeGarmentAndHem": true,
+        "matchingOutfitMotifsColours": true,
+        "watercolourPencilStylePreserved": true,
+        "paleAquaStudioBackdrop": true,
+        "softContactShadow": true,
+        "noObjectsTextOrExtraPeople": true
+      },
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "bytes": 169494
+    },
+    {
+      "id": "ocean-03",
+      "source": "assets/products/backgrounds/ocean-03-front.webp",
+      "workspacePath": "public/assets/products/backgrounds/ocean-03-front.webp",
+      "backdropColor": "#e9f1ef",
+      "prompt": "Use case: precise-object-edit. Asset type: a single front fashion illustration with a subtle studio background for a portfolio website.\nInput image is the edit target, a paired front/back design sheet. Select ONLY the LEFT FRONT figure. Remove the RIGHT REAR figure entirely.\nKeep the selected LEFT girl, face, hair, age, body proportions, pose, complete outfit silhouette, drape, seams, motifs, exact navy/blue/aqua/seafoam colours, hands, socks and sneakers faithful to the input. Retain the same watercolor-and-pencil fashion illustration style. Change only the surrounding backdrop and framing needed to isolate that front figure. Do not redesign, photorealize, age up, add details or cover any garment.\nOutput exactly ONE full-body FRONT girl, centered on a portrait 3:4 canvas, ideally 1200 x 1600. Her complete head, both hands, all garment edges, full hems and both shoes must remain visible, with generous 8-10 percent clear margins above/below and comfortable side margins.\nBackground: an elegant very pale seafoam/pale-aqua illustrated studio backdrop, colour direction #e9f1ef. Use a soft watercolor curved studio wall and a quiet abstract marine-toned wash, fading gently into a light studio floor. A soft illustrated contact shadow grounds the shoes. Keep the background restrained, low contrast and harmonious, so every outfit edge remains easy to see.\nNo literal underwater scene, water surface, fish, shells, coral objects, props, furniture, pedestal or extra decoration. No other people, ghost rear figure, stray limb, garment fragments, labels, text, borders, logo or watermark.\nSubject identification only: LEFT front subject: long loose brown hair and aqua flower clip, layered navy dress with pale-blue asymmetric cascade and aqua floral/seaweed motifs.",
+      "referenceImage": "public/assets/products/ocean-03-sheet.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": {
+        "singleFrontFigure": true,
+        "rearFigureRemoved": true,
+        "completeHeadHandsSneakers": true,
+        "completeGarmentAndHem": true,
+        "matchingOutfitMotifsColours": true,
+        "watercolourPencilStylePreserved": true,
+        "paleAquaStudioBackdrop": true,
+        "softContactShadow": true,
+        "noObjectsTextOrExtraPeople": true
+      },
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "bytes": 179314
+    },
+    {
+      "id": "ocean-04",
+      "source": "assets/products/backgrounds/ocean-04-front.webp",
+      "workspacePath": "public/assets/products/backgrounds/ocean-04-front.webp",
+      "backdropColor": "#e9f1ef",
+      "prompt": "Use case: precise-object-edit. Asset type: a single front fashion illustration with a subtle studio background for a portfolio website.\nInput image is the edit target, a paired front/back design sheet. Select ONLY the LEFT FRONT figure. Remove the RIGHT REAR figure entirely.\nKeep the selected LEFT girl, face, hair, age, body proportions, pose, complete outfit silhouette, drape, seams, motifs, exact navy/blue/aqua/seafoam colours, hands, socks and sneakers faithful to the input. Retain the same watercolor-and-pencil fashion illustration style. Change only the surrounding backdrop and framing needed to isolate that front figure. Do not redesign, photorealize, age up, add details or cover any garment.\nOutput exactly ONE full-body FRONT girl, centered on a portrait 3:4 canvas, ideally 1200 x 1600. Her complete head, both hands, all garment edges, full hems and both shoes must remain visible, with generous 8-10 percent clear margins above/below and comfortable side margins.\nBackground: an elegant very pale seafoam/pale-aqua illustrated studio backdrop, colour direction #e9f1ef. Use a soft watercolor curved studio wall and a quiet abstract marine-toned wash, fading gently into a light studio floor. A soft illustrated contact shadow grounds the shoes. Keep the background restrained, low contrast and harmonious, so every outfit edge remains easy to see.\nNo literal underwater scene, water surface, fish, shells, coral objects, props, furniture, pedestal or extra decoration. No other people, ghost rear figure, stray limb, garment fragments, labels, text, borders, logo or watermark.\nSubject identification only: LEFT front subject: messy high bun, spiral seafoam bodice, translucent pale-aqua balloon sleeves, gathered balloon shorts and marine/floral motifs.",
+      "referenceImage": "public/assets/products/ocean-04-sheet.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": {
+        "singleFrontFigure": true,
+        "rearFigureRemoved": true,
+        "completeHeadHandsSneakers": true,
+        "completeGarmentAndHem": true,
+        "matchingOutfitMotifsColours": true,
+        "watercolourPencilStylePreserved": true,
+        "paleAquaStudioBackdrop": true,
+        "softContactShadow": true,
+        "noObjectsTextOrExtraPeople": true
+      },
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "bytes": 140388
+    },
+    {
+      "id": "ocean-05",
+      "source": "assets/products/backgrounds/ocean-05-front.webp",
+      "workspacePath": "public/assets/products/backgrounds/ocean-05-front.webp",
+      "backdropColor": "#e9f1ef",
+      "prompt": "Use case: precise-object-edit. Asset type: a single front fashion illustration with a subtle studio background for a portfolio website.\nInput image is the edit target, a paired front/back design sheet. Select ONLY the LEFT FRONT figure. Remove the RIGHT REAR figure entirely.\nKeep the selected LEFT girl, face, hair, age, body proportions, pose, complete outfit silhouette, drape, seams, motifs, exact navy/blue/aqua/seafoam colours, hands, socks and sneakers faithful to the input. Retain the same watercolor-and-pencil fashion illustration style. Change only the surrounding backdrop and framing needed to isolate that front figure. Do not redesign, photorealize, age up, add details or cover any garment.\nOutput exactly ONE full-body FRONT girl, centered on a portrait 3:4 canvas, ideally 1200 x 1600. Her complete head, both hands, all garment edges, full hems and both shoes must remain visible, with generous 8-10 percent clear margins above/below and comfortable side margins.\nBackground: an elegant very pale seafoam/pale-aqua illustrated studio backdrop, colour direction #e9f1ef. Use a soft watercolor curved studio wall and a quiet abstract marine-toned wash, fading gently into a light studio floor. A soft illustrated contact shadow grounds the shoes. Keep the background restrained, low contrast and harmonious, so every outfit edge remains easy to see.\nNo literal underwater scene, water surface, fish, shells, coral objects, props, furniture, pedestal or extra decoration. No other people, ghost rear figure, stray limb, garment fragments, labels, text, borders, logo or watermark.\nSubject identification only: LEFT front subject: two braids, aqua scalloped cape top with marine embroidery, wide-leg navy/aqua wave-panel trousers.",
+      "referenceImage": "public/assets/products/ocean-05-sheet.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": {
+        "singleFrontFigure": true,
+        "rearFigureRemoved": true,
+        "completeHeadHandsSneakers": true,
+        "completeGarmentAndHem": true,
+        "matchingOutfitMotifsColours": true,
+        "watercolourPencilStylePreserved": true,
+        "paleAquaStudioBackdrop": true,
+        "softContactShadow": true,
+        "noObjectsTextOrExtraPeople": true
+      },
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "bytes": 172336
+    },
+    {
+      "id": "ocean-06",
+      "source": "assets/products/backgrounds/ocean-06-front.webp",
+      "workspacePath": "public/assets/products/backgrounds/ocean-06-front.webp",
+      "backdropColor": "#e9f1ef",
+      "prompt": "Use case: precise-object-edit. Asset type: a single front fashion illustration with a subtle studio background for a portfolio website.\nInput image is the edit target, a paired front/back design sheet. Select ONLY the LEFT FRONT figure. Remove the RIGHT REAR figure entirely.\nKeep the selected LEFT girl, face, hair, age, body proportions, pose, complete outfit silhouette, drape, seams, motifs, exact navy/blue/aqua/seafoam colours, hands, socks and sneakers faithful to the input. Retain the same watercolor-and-pencil fashion illustration style. Change only the surrounding backdrop and framing needed to isolate that front figure. Do not redesign, photorealize, age up, add details or cover any garment.\nOutput exactly ONE full-body FRONT girl, centered on a portrait 3:4 canvas, ideally 1200 x 1600. Her complete head, both hands, all garment edges, full hems and both shoes must remain visible, with generous 8-10 percent clear margins above/below and comfortable side margins.\nBackground: an elegant very pale seafoam/pale-aqua illustrated studio backdrop, colour direction #e9f1ef. Use a soft watercolor curved studio wall and a quiet abstract marine-toned wash, fading gently into a light studio floor. A soft illustrated contact shadow grounds the shoes. Keep the background restrained, low contrast and harmonious, so every outfit edge remains easy to see.\nNo literal underwater scene, water surface, fish, shells, coral objects, props, furniture, pedestal or extra decoration. No other people, ghost rear figure, stray limb, garment fragments, labels, text, borders, logo or watermark.\nSubject identification only: LEFT front subject: curly high bun, asymmetrical horizontal-wave top and navy/aqua sarong wrap skirt with small yellow stars.",
+      "referenceImage": "public/assets/products/ocean-06-sheet.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": {
+        "singleFrontFigure": true,
+        "rearFigureRemoved": true,
+        "completeHeadHandsSneakers": true,
+        "completeGarmentAndHem": true,
+        "matchingOutfitMotifsColours": true,
+        "watercolourPencilStylePreserved": true,
+        "paleAquaStudioBackdrop": true,
+        "softContactShadow": true,
+        "noObjectsTextOrExtraPeople": true
+      },
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "bytes": 136286
+    }
+  ]
+}

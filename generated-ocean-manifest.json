@@ -1,0 +1,246 @@
+{
+  "tool": "built-in image_gen",
+  "referenceImage": "public/assets/ocean-whispers.webp",
+  "products": [
+    {
+      "id": "ocean-01",
+      "prompt": "Use case: precise-object-edit. Asset type: a clean two-view fashion turnaround sheet for a portfolio website. Input image 1 is the edit target and style reference, a six-look girlswear lineup. Select ONLY the specified girl and her outfit; remove every neighbouring model, stray garment fragment, colour swatch and background decoration. Preserve the selected front outfit's silhouette, proportions, surface motifs, exact blue/aqua/seafoam colours and watercolor/pencil fashion-illustration style. Keep the same child character, same young age and child-appropriate proportions; do not age up. Create exactly TWO full-body figures of that same girl and same outfit: FRONT view wholly inside the LEFT equal half, a plausible matching BACK view wholly inside the RIGHT equal half. The rear is a new design concept consistent with the front, with no arbitrary extra features or cutouts. Both heads, hands and sneakers fully visible. Clean white background, generous white centre gutter, white margins all around. Neither figure may cross the image midpoint. Straight-on fashion plate at matching scale. No labels, no text, no watermark, no other person or object. Landscape sheet.\nSpecified subject: Select the FIRST/LEFTMOST girl: messy updo, blue asymmetrical wrap top with layered shoulder ruffles on the viewer-left shoulder, seafoam short sleeve on viewer-right, marine floral detail at the upper chest, navy tied waist sash, short layered blue-and-seafoam wrap skirt, white-and-blue high-top sneakers. Preserve all visible front draping, ruffle placement, skirt layers and colours. Back view uses a modest matching blue top and same short layered wrap skirt.",
+      "workspacePath": "public/assets/products/ocean-01-sheet.webp",
+      "source": "assets/products/ocean-01-sheet.webp",
+      "frontProvenance": "AI-refined front based on supplied original artwork",
+      "backProvenance": "AI-generated matching rear concept; not an original PDF back view",
+      "visualQA": {
+        "figures": 2,
+        "frontLeft": true,
+        "backRight": true,
+        "noNeighbours": true,
+        "fullHeadAndShoes": true,
+        "whiteBackground": true,
+        "matchingIllustrationStyle": true
+      },
+      "sourceWidth": 1539,
+      "sourceHeight": 1022,
+      "bytes": 120510,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 769.5,
+        "height": 1022
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-refined front based on supplied original artwork"
+        },
+        {
+          "label": "Back concept",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated matching rear concept; not an original PDF back view"
+        }
+      ]
+    },
+    {
+      "id": "ocean-03",
+      "prompt": "Use case: precise-object-edit. Asset type: a clean two-view fashion turnaround sheet for a portfolio website. Input image 1 is the edit target and style reference, a six-look girlswear lineup. Select ONLY the specified girl and her outfit; remove every neighbouring model, stray garment fragment, colour swatch and background decoration. Preserve the selected front outfit's silhouette, proportions, surface motifs, exact blue/aqua/seafoam colours and watercolor/pencil fashion-illustration style. Keep the same child character, same young age and child-appropriate proportions; do not age up. Create exactly TWO full-body figures of that same girl and same outfit: FRONT view wholly inside the LEFT equal half, a plausible matching BACK view wholly inside the RIGHT equal half. The rear is a new design concept consistent with the front, with no arbitrary extra features or cutouts. Both heads, hands and sneakers fully visible. Clean white background, generous white centre gutter, white margins all around. Neither figure may cross the image midpoint. Straight-on fashion plate at matching scale. No labels, no text, no watermark, no other person or object. Landscape sheet.\nSpecified subject: Select the THIRD girl from the left: long loose brown hair with small aqua flower clip, sleeveless knee-length high-low navy dress with a sweeping pale-blue layered asymmetric front panel and aqua floral appliqué clusters plus flowing seaweed-like embroidery near the hem, white-and-blue high-top sneakers. Preserve the front dress layering, floral placements, hem, hair and colours. New back view is the same sleeveless dress with a modest high back and matching floral/water motifs.",
+      "workspacePath": "public/assets/products/ocean-03-sheet.webp",
+      "source": "assets/products/ocean-03-sheet.webp",
+      "frontProvenance": "AI-refined front based on supplied original artwork",
+      "backProvenance": "AI-generated matching rear concept; not an original PDF back view",
+      "visualQA": {
+        "figures": 2,
+        "frontLeft": true,
+        "backRight": true,
+        "noNeighbours": true,
+        "fullHeadAndShoes": true,
+        "whiteBackground": true,
+        "matchingIllustrationStyle": true
+      },
+      "sourceWidth": 1539,
+      "sourceHeight": 1022,
+      "bytes": 160316,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 769.5,
+        "height": 1022
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-refined front based on supplied original artwork"
+        },
+        {
+          "label": "Back concept",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated matching rear concept; not an original PDF back view"
+        }
+      ]
+    },
+    {
+      "id": "ocean-04",
+      "prompt": "Use case: precise-object-edit. Asset type: a clean two-view fashion turnaround sheet for a portfolio website. Input image 1 is the edit target and style reference, a six-look girlswear lineup. Select ONLY the specified girl and her outfit; remove every neighbouring model, stray garment fragment, colour swatch and background decoration. Preserve the selected front outfit's silhouette, proportions, surface motifs, exact blue/aqua/seafoam colours and watercolor/pencil fashion-illustration style. Keep the same child character, same young age and child-appropriate proportions; do not age up. Create exactly TWO full-body figures of that same girl and same outfit: FRONT view wholly inside the LEFT equal half, a plausible matching BACK view wholly inside the RIGHT equal half. The rear is a new design concept consistent with the front, with no arbitrary extra features or cutouts. Both heads, hands and sneakers fully visible. Clean white background, generous white centre gutter, white margins all around. Neither figure may cross the image midpoint. Straight-on fashion plate at matching scale. No labels, no text, no watermark, no other person or object. Landscape sheet.\nSpecified subject: Select the FOURTH girl from the left: messy high bun, seafoam/grey-blue sleeveless wrap bodice with large spiral decoration, cold-shoulder translucent pale-aqua balloon sleeves with gathered cuffs, matching gathered balloon shorts with white and aqua marine/floral motifs, white-and-blue high-top sneakers. Preserve the selected front outfit exactly, including sleeves, spiral, proportions and shorts. A modest matching back continues the same design language, with no extra straps or new cutouts.",
+      "workspacePath": "public/assets/products/ocean-04-sheet.webp",
+      "source": "assets/products/ocean-04-sheet.webp",
+      "frontProvenance": "AI-refined front based on supplied original artwork",
+      "backProvenance": "AI-generated matching rear concept; not an original PDF back view",
+      "visualQA": {
+        "figures": 2,
+        "frontLeft": true,
+        "backRight": true,
+        "noNeighbours": true,
+        "fullHeadAndShoes": true,
+        "whiteBackground": true,
+        "matchingIllustrationStyle": true
+      },
+      "sourceWidth": 1539,
+      "sourceHeight": 1022,
+      "bytes": 114372,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 769.5,
+        "height": 1022
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-refined front based on supplied original artwork"
+        },
+        {
+          "label": "Back concept",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated matching rear concept; not an original PDF back view"
+        }
+      ]
+    },
+    {
+      "id": "ocean-05",
+      "prompt": "Use case: precise-object-edit. Asset type: a clean two-view fashion turnaround sheet for a portfolio website. Input image 1 is the edit target and style reference, a six-look girlswear lineup. Select ONLY the specified girl and her outfit; remove every neighbouring model, stray garment fragment, colour swatch and background decoration. Preserve the selected front outfit's silhouette, proportions, surface motifs, exact blue/aqua/seafoam colours and watercolor/pencil fashion-illustration style. Keep the same child character, same young age and child-appropriate proportions; do not age up. Create exactly TWO full-body figures of that same girl and same outfit: FRONT view wholly inside the LEFT equal half, a plausible matching BACK view wholly inside the RIGHT equal half. The rear is a new design concept consistent with the front, with no arbitrary extra features or cutouts. Both heads, hands and sneakers fully visible. Clean white background, generous white centre gutter, white margins all around. Neither figure may cross the image midpoint. Straight-on fashion plate at matching scale. No labels, no text, no watermark, no other person or object. Landscape sheet.\nSpecified subject: Select the FIFTH girl from the left: brown hair in two braids, aqua/turquoise cape-style top with wide scalloped sleeves and sea-life embroidery including a small yellow starfish, white inner top, matching wide-leg full-length trousers with sweeping navy, pale-blue and turquoise wave panels and marine motif accents, white-and-blue high-top sneakers. Preserve the front cape shape, wave trouser panels, motifs and colours. New back view continues the cape and waves coherently; keep this the same young girl.",
+      "workspacePath": "public/assets/products/ocean-05-sheet.webp",
+      "source": "assets/products/ocean-05-sheet.webp",
+      "frontProvenance": "AI-refined front based on supplied original artwork",
+      "backProvenance": "AI-generated matching rear concept; not an original PDF back view",
+      "visualQA": {
+        "figures": 2,
+        "frontLeft": true,
+        "backRight": true,
+        "noNeighbours": true,
+        "fullHeadAndShoes": true,
+        "whiteBackground": true,
+        "matchingIllustrationStyle": true
+      },
+      "sourceWidth": 1539,
+      "sourceHeight": 1022,
+      "bytes": 172424,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 769.5,
+        "height": 1022
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-refined front based on supplied original artwork"
+        },
+        {
+          "label": "Back concept",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated matching rear concept; not an original PDF back view"
+        }
+      ]
+    },
+    {
+      "id": "ocean-06",
+      "prompt": "Use case: precise-object-edit. Asset type: a clean two-view fashion turnaround sheet for a portfolio website. Input image 1 is the edit target and style reference, a six-look girlswear lineup. Select ONLY the specified girl and her outfit; remove every neighbouring model, stray garment fragment, colour swatch and background decoration. Preserve the selected front outfit's silhouette, proportions, surface motifs, exact blue/aqua/seafoam colours and watercolor/pencil fashion-illustration style. Keep the same child character, same young age and child-appropriate proportions; do not age up. Create exactly TWO full-body figures of that same girl and same outfit: FRONT view wholly inside the LEFT equal half, a plausible matching BACK view wholly inside the RIGHT equal half. The rear is a new design concept consistent with the front, with no arbitrary extra features or cutouts. Both heads, hands and sneakers fully visible. Clean white background, generous white centre gutter, white margins all around. Neither figure may cross the image midpoint. Straight-on fashion plate at matching scale. No labels, no text, no watermark, no other person or object. Landscape sheet.\nSpecified subject: Select the SIXTH/RIGHTMOST girl: curly messy high bun, asymmetric short-sleeve/sleeveless navy and seafoam top with horizontal aqua wave bands and tiny yellow stars, short navy and turquoise asymmetric sarong-style wrap skirt tied at viewer-left hip with layered wavy hems and star motifs, white-and-blue high-top sneakers. Preserve selected front wave bands, sash tie, skirt layers, star accents and colours. New back view continues the same modest top and wrap skirt, without adding new features.",
+      "workspacePath": "public/assets/products/ocean-06-sheet.webp",
+      "source": "assets/products/ocean-06-sheet.webp",
+      "frontProvenance": "AI-refined front based on supplied original artwork",
+      "backProvenance": "AI-generated matching rear concept; not an original PDF back view",
+      "visualQA": {
+        "figures": 2,
+        "frontLeft": true,
+        "backRight": true,
+        "noNeighbours": true,
+        "fullHeadAndShoes": true,
+        "whiteBackground": true,
+        "matchingIllustrationStyle": true
+      },
+      "sourceWidth": 1539,
+      "sourceHeight": 1022,
+      "bytes": 121696,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 769.5,
+        "height": 1022
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-refined front based on supplied original artwork"
+        },
+        {
+          "label": "Back concept",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated matching rear concept; not an original PDF back view"
+        }
+      ]
+    }
+  ]
+}

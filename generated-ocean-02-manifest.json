@@ -1,0 +1,33 @@
+[
+  {
+    "id": "ocean-02",
+    "source": "assets/products/ocean-02-sheet.webp",
+    "prompt": "Use case: precise-object-edit. Asset: one ecommerce fashion design sheet, exactly TWO full-body views side by side on a pure white background, FRONT on LEFT and BACK on RIGHT. Edit target is the SECOND girl from the left in the supplied six-girl reference: the high-bun girl in a short cap-sleeve navy and aqua botanical motif top with slate sea-green voluminous balloon trousers with large side pockets and gathered ankles, blue-and-white high-top sneakers. Isolate ONLY this exact outfit and girl. Remove all five other figures and EVERY stray limb, garment edge, palette swatch, decoration or fragment. Left view: faithfully reproduce her original front outfit, botanical motif, proportions and colors, complete head to shoes, preserving illustrated watercolor/pencil fashion style. Right view: generate a plausible matching rear view of the SAME outfit and girl, same colors, top length, high bun, balloon trouser silhouette, pockets and sneakers. The back is a design concept, do not add extra garment features or logos. Both figures have equal height and scale, each centered inside its OWN half with generous white margins on all sides and a wide white gutter; zero overlap, no clipping, no text or labels. Crisp garment edges, consistent lighting/style. Do not photorealize, age up, sexualize, or change the childlike fashion illustration.",
+    "frontProvenance": "AI-refined front",
+    "backProvenance": "AI concept back",
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "views": [
+      {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI-refined front"
+      },
+      {
+        "label": "Back",
+        "crop": {
+          "x": 768,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI concept back"
+      }
+    ]
+  }
+]

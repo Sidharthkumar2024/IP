@@ -1,0 +1,880 @@
+{
+  "schemaVersion": 1,
+  "purpose": "CSS source windows for 25 distinct fashion designs; source image pixels are not cropped or edited. Names are descriptive portfolio labels, not asserted original titles.",
+  "counts": {
+    "total": 25,
+    "women": 19,
+    "kids": 6,
+    "byCollection": {
+      "Contemporary Ethnic": 6,
+      "MotifMorph CAD": 5,
+      "Shibori Stories": 1,
+      "Peel to Possibility": 1,
+      "Ocean Whispers": 6,
+      "Folk Fusion": 6
+    }
+  },
+  "sourceEvidence": {
+    "selectedOriginals": 10,
+    "lavenderIndividualSource": "PDF page 88 contains a 3-column, 2-row final range with six complete individual photographs. PDF page 89 remains the collection/group image.",
+    "motifFrontBack": "PDF pages 45,47,49,51,53 each contain the front and back of a single outfit, yielding five designs.",
+    "shiboriFrontBack": "PDF page 41 shows back on left and front on right of one dress.",
+    "peelFrontBackTechnical": "PDF page 27 shows one outfit: front left, back center, technical flats right.",
+    "kidsClassification": "PDF page 68 Inspiration Note and page 73 Concept Note explicitly state girls casualwear/girlswear design development. The six figures on page 76 therefore belong to Kidswear.",
+    "womenClassification": "The six lavender looks, five MotifMorph looks, Shibori dress, Peel outfit, and six Folk Fusion looks depict adult womenswear; Folk brief p95 describes women aged20-35.",
+    "noNewPhotography": "ethnic-individual-range.webp is a complete encoding of original p88 image. All 25 source windows use unchanged original artwork.",
+    "lavenderCollectionViews": "Each lavender design also has a Collection look view from the exact page89 source selected by the user. These source windows retain adjacent edges where the original looks overlap. Individual study views remain sourced from page88 and may differ in styling."
+  },
+  "products": [
+    {
+      "id": "lavender-stripe-drape-set",
+      "name": "Lavender Stripe Drape Set",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 9,
+        "y": 37,
+        "width": 448,
+        "height": 492
+      },
+      "views": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 9,
+            "y": 37,
+            "width": 448,
+            "height": 492
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 0,
+            "y": 100,
+            "width": 292,
+            "height": 730
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "lavender-floral-trail-set",
+      "name": "Lavender Floral Trail Set",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 468,
+        "y": 37,
+        "width": 463,
+        "height": 492
+      },
+      "views": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 468,
+            "y": 37,
+            "width": 463,
+            "height": 492
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 240,
+            "y": 100,
+            "width": 277,
+            "height": 730
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "lavender-longline-coord",
+      "name": "Lavender Longline Co-ord",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 943,
+        "y": 37,
+        "width": 447,
+        "height": 492
+      },
+      "views": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 943,
+            "y": 37,
+            "width": 447,
+            "height": 492
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 454,
+            "y": 100,
+            "width": 267,
+            "height": 730
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "lavender-pleated-cape-set",
+      "name": "Lavender Pleated Cape Set",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 9,
+        "y": 535,
+        "width": 448,
+        "height": 497
+      },
+      "views": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 9,
+            "y": 535,
+            "width": 448,
+            "height": 497
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 625,
+            "y": 100,
+            "width": 287,
+            "height": 730
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "lavender-asymmetric-sari-set",
+      "name": "Lavender Asymmetric Sari Set",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 468,
+        "y": 535,
+        "width": 463,
+        "height": 497
+      },
+      "views": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 468,
+            "y": 535,
+            "width": 463,
+            "height": 497
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 840,
+            "y": 100,
+            "width": 280,
+            "height": 730
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "lavender-sculpted-sleeve-dress",
+      "name": "Lavender Sculpted Sleeve Dress",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 943,
+        "y": 535,
+        "width": 447,
+        "height": 497
+      },
+      "views": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 943,
+            "y": 535,
+            "width": 447,
+            "height": 497
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 970,
+            "y": 100,
+            "width": 430,
+            "height": 730
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "ivory-wrap-dhoti-set",
+      "name": "Ivory Wrap & Dhoti Set",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/motif-monochrome.webp",
+      "sourceWidth": 1200,
+      "sourceHeight": 1150,
+      "pdfPage": 45,
+      "crop": {
+        "x": 25,
+        "y": 0,
+        "width": 560,
+        "height": 1150
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 25,
+            "y": 0,
+            "width": 560,
+            "height": 1150
+          }
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 615,
+            "y": 0,
+            "width": 560,
+            "height": 1150
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "burgundy-motif-cape-set",
+      "name": "Burgundy Motif Cape Set",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/motif-burgundy.webp",
+      "sourceWidth": 1200,
+      "sourceHeight": 1150,
+      "pdfPage": 47,
+      "crop": {
+        "x": 55,
+        "y": 0,
+        "width": 520,
+        "height": 1150
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 55,
+            "y": 0,
+            "width": 520,
+            "height": 1150
+          }
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 615,
+            "y": 0,
+            "width": 550,
+            "height": 1150
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "monochrome-bomber-drape-set",
+      "name": "Monochrome Bomber Drape Set",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/motif-bomber.webp",
+      "sourceWidth": 1200,
+      "sourceHeight": 1097,
+      "pdfPage": 49,
+      "crop": {
+        "x": 60,
+        "y": 0,
+        "width": 535,
+        "height": 1097
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 60,
+            "y": 0,
+            "width": 535,
+            "height": 1097
+          }
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 610,
+            "y": 0,
+            "width": 530,
+            "height": 1097
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "rose-motif-cape-set",
+      "name": "Rose Motif Cape Set",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/motif-rose.webp",
+      "sourceWidth": 1200,
+      "sourceHeight": 1097,
+      "pdfPage": 51,
+      "crop": {
+        "x": 12,
+        "y": 0,
+        "width": 570,
+        "height": 1097
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 12,
+            "y": 0,
+            "width": 570,
+            "height": 1097
+          }
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 610,
+            "y": 0,
+            "width": 570,
+            "height": 1097
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "ivory-noir-draped-gown",
+      "name": "Ivory Noir Draped Gown",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/motif-couture.webp",
+      "sourceWidth": 1200,
+      "sourceHeight": 1097,
+      "pdfPage": 53,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 590,
+        "height": 1097
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 590,
+            "height": 1097
+          }
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 610,
+            "y": 0,
+            "width": 590,
+            "height": 1097
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "shibori-halter-drape-dress",
+      "name": "Shibori Halter Drape Dress",
+      "collection": "Shibori Stories",
+      "category": "women",
+      "source": "assets/shibori-stories.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1400,
+      "pdfPage": 41,
+      "crop": {
+        "x": 700,
+        "y": 0,
+        "width": 700,
+        "height": 1400
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 700,
+            "y": 0,
+            "width": 700,
+            "height": 1400
+          }
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 700,
+            "height": 1400
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "golden-peel-cape-skirt",
+      "name": "Golden Peel Cape & Drape Skirt",
+      "collection": "Peel to Possibility",
+      "category": "women",
+      "source": "assets/peel-to-possibility.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 933,
+      "pdfPage": 27,
+      "crop": {
+        "x": 30,
+        "y": 0,
+        "width": 405,
+        "height": 933
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 30,
+            "y": 0,
+            "width": 405,
+            "height": 933
+          }
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 430,
+            "y": 0,
+            "width": 300,
+            "height": 933
+          }
+        },
+        {
+          "label": "Technical drawings",
+          "crop": {
+            "x": 733,
+            "y": 112,
+            "width": 667,
+            "height": 800
+          }
+        }
+      ],
+      "notes": "Descriptive website name based on visible design; not an original product title or sale listing."
+    },
+    {
+      "id": "tide-ruffle-wrap-set",
+      "name": "Tide Ruffle Wrap Set",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/ocean-whispers.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 930,
+      "pdfPage": 76,
+      "crop": {
+        "x": 0,
+        "y": 112,
+        "width": 251,
+        "height": 805
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 0,
+            "y": 112,
+            "width": 251,
+            "height": 805
+          }
+        }
+      ],
+      "notes": "Girls casualwear: PDF pages 68 and 73 explicitly describe this collection for girls. Source windows preserve the original six-look illustration; neighbouring edges may remain where silhouettes overlap."
+    },
+    {
+      "id": "seafoam-pocket-coord",
+      "name": "Seafoam Pocket Co-ord",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/ocean-whispers.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 930,
+      "pdfPage": 76,
+      "crop": {
+        "x": 190,
+        "y": 112,
+        "width": 253,
+        "height": 805
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 190,
+            "y": 112,
+            "width": 253,
+            "height": 805
+          }
+        }
+      ],
+      "notes": "Girls casualwear: PDF pages 68 and 73 explicitly describe this collection for girls. Source windows preserve the original six-look illustration; neighbouring edges may remain where silhouettes overlap."
+    },
+    {
+      "id": "coral-cascade-dress",
+      "name": "Coral Cascade Dress",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/ocean-whispers.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 930,
+      "pdfPage": 76,
+      "crop": {
+        "x": 422,
+        "y": 112,
+        "width": 283,
+        "height": 805
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 422,
+            "y": 112,
+            "width": 283,
+            "height": 805
+          }
+        }
+      ],
+      "notes": "Girls casualwear: PDF pages 68 and 73 explicitly describe this collection for girls. Source windows preserve the original six-look illustration; neighbouring edges may remain where silhouettes overlap."
+    },
+    {
+      "id": "sea-spiral-balloon-set",
+      "name": "Sea Spiral Balloon Set",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/ocean-whispers.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 930,
+      "pdfPage": 76,
+      "crop": {
+        "x": 650,
+        "y": 112,
+        "width": 252,
+        "height": 805
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 650,
+            "y": 112,
+            "width": 252,
+            "height": 805
+          }
+        }
+      ],
+      "notes": "Girls casualwear: PDF pages 68 and 73 explicitly describe this collection for girls. Source windows preserve the original six-look illustration; neighbouring edges may remain where silhouettes overlap."
+    },
+    {
+      "id": "ocean-wave-palazzo-set",
+      "name": "Ocean Wave Palazzo Set",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/ocean-whispers.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 930,
+      "pdfPage": 76,
+      "crop": {
+        "x": 841,
+        "y": 112,
+        "width": 323,
+        "height": 805
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 841,
+            "y": 112,
+            "width": 323,
+            "height": 805
+          }
+        }
+      ],
+      "notes": "Girls casualwear: PDF pages 68 and 73 explicitly describe this collection for girls. Source windows preserve the original six-look illustration; neighbouring edges may remain where silhouettes overlap."
+    },
+    {
+      "id": "starfish-wrap-set",
+      "name": "Starfish Wrap Set",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/ocean-whispers.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 930,
+      "pdfPage": 76,
+      "crop": {
+        "x": 1127,
+        "y": 112,
+        "width": 273,
+        "height": 805
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 1127,
+            "y": 112,
+            "width": 273,
+            "height": 805
+          }
+        }
+      ],
+      "notes": "Girls casualwear: PDF pages 68 and 73 explicitly describe this collection for girls. Source windows preserve the original six-look illustration; neighbouring edges may remain where silhouettes overlap."
+    },
+    {
+      "id": "warli-bloom-jacket-set",
+      "name": "Warli Bloom Jacket Set",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/folk-fusion.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 700,
+      "pdfPage": 103,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 255,
+        "height": 700
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 255,
+            "height": 700
+          }
+        }
+      ],
+      "notes": "Original group illustration shown through a CSS source window. Neighbouring garment edges can remain where the original silhouettes overlap."
+    },
+    {
+      "id": "folk-leaf-shirt-dress",
+      "name": "Folk Leaf Shirt Dress",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/folk-fusion.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 700,
+      "pdfPage": 103,
+      "crop": {
+        "x": 239,
+        "y": 0,
+        "width": 257,
+        "height": 700
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 239,
+            "y": 0,
+            "width": 257,
+            "height": 700
+          }
+        }
+      ],
+      "notes": "Original group illustration shown through a CSS source window. Neighbouring garment edges can remain where the original silhouettes overlap."
+    },
+    {
+      "id": "tribal-motif-dhoti-set",
+      "name": "Tribal Motif Dhoti Set",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/folk-fusion.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 700,
+      "pdfPage": 103,
+      "crop": {
+        "x": 473,
+        "y": 0,
+        "width": 260,
+        "height": 700
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 473,
+            "y": 0,
+            "width": 260,
+            "height": 700
+          }
+        }
+      ],
+      "notes": "Original group illustration shown through a CSS source window. Neighbouring garment edges can remain where the original silhouettes overlap."
+    },
+    {
+      "id": "sun-motif-drape-dress",
+      "name": "Sun Motif Drape Dress",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/folk-fusion.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 700,
+      "pdfPage": 103,
+      "crop": {
+        "x": 711,
+        "y": 0,
+        "width": 263,
+        "height": 700
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 711,
+            "y": 0,
+            "width": 263,
+            "height": 700
+          }
+        }
+      ],
+      "notes": "Original group illustration shown through a CSS source window. Neighbouring garment edges can remain where the original silhouettes overlap."
+    },
+    {
+      "id": "warli-wrap-culotte-set",
+      "name": "Warli Wrap Culotte Set",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/folk-fusion.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 700,
+      "pdfPage": 103,
+      "crop": {
+        "x": 924,
+        "y": 0,
+        "width": 264,
+        "height": 700
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 924,
+            "y": 0,
+            "width": 264,
+            "height": 700
+          }
+        }
+      ],
+      "notes": "Original group illustration shown through a CSS source window. Neighbouring garment edges can remain where the original silhouettes overlap."
+    },
+    {
+      "id": "folk-wave-cape-set",
+      "name": "Folk Wave Cape Set",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/folk-fusion.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 700,
+      "pdfPage": 103,
+      "crop": {
+        "x": 1164,
+        "y": 0,
+        "width": 236,
+        "height": 700
+      },
+      "views": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 1164,
+            "y": 0,
+            "width": 236,
+            "height": 700
+          }
+        }
+      ],
+      "notes": "Original group illustration shown through a CSS source window. Neighbouring garment edges can remain where the original silhouettes overlap."
+    }
+  ]
+}

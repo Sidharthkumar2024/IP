@@ -1,0 +1,188 @@
+[
+  {
+    "id": "ethnic-01",
+    "source": "assets/products/ethnic-01-sheet.webp",
+    "prompt": "Use case: product-mockup / precise-object-edit. Create ONE polished ecommerce fashion turnaround sheet for ONLY the outfit in the following reference panel: FIRST photograph at TOP LEFT: adult woman, lavender and white vertical-stripe knot-front crop blouse with draped voluminous open sleeves, matching fluid striped wide-leg trousers; preserve the tied chest detail and loose sleeve drape, no skirts. Input is a six-photo design range; select ONLY that specified panel, discard all other designs. Exactly TWO full-body views side-by-side: faithful FRONT view on LEFT and a plausible matching BACK view on RIGHT of the SAME adult woman and outfit. Keep the exact lavender/ivory palette, original print shapes and garment silhouette, hems, construction direction and accessories. Rear view must be a restrained design continuation; no arbitrary added bows, zips, logos or new garments. Use photorealistic premium studio catalogue photography on seamless pure white with soft neutral grounding shadows. Both adult models same height, same body, hairstyle and outfit scale; each entirely inside its own equal half, with ample white margins and a wide white gutter. Head, hands, full garments, trailing hems and shoes fully visible. No other people, no cropped neighbour fragments, no labels, no text, no watermarks. Do not merge the two views. The left view reproduces the supplied front design, the right is an imagined reverse concept. Landscape sheet, balanced equal left/right panels.",
+    "frontProvenance": "AI studio front",
+    "backProvenance": "AI concept back",
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "views": [
+      {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI studio front"
+      },
+      {
+        "label": "Back",
+        "crop": {
+          "x": 768,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI concept back"
+      }
+    ]
+  },
+  {
+    "id": "ethnic-02",
+    "source": "assets/products/ethnic-02-sheet.webp",
+    "prompt": "Use case: product-mockup / precise-object-edit. Create ONE polished ecommerce fashion turnaround sheet for ONLY the outfit in the following reference panel: SECOND photograph at TOP CENTRE: adult woman in lavender deep-V fitted sleeveless bodice and wide flowing floral-print draped trouser/gown silhouette with a dramatic waist cutout and long side scarf train; preserve exact floral print, waist structure, draped silhouette and sunglasses. Input is a six-photo design range; select ONLY that specified panel, discard all other designs. Exactly TWO full-body views side-by-side: faithful FRONT view on LEFT and a plausible matching BACK view on RIGHT of the SAME adult woman and outfit. Keep the exact lavender/ivory palette, original print shapes and garment silhouette, hems, construction direction and accessories. Rear view must be a restrained design continuation; no arbitrary added bows, zips, logos or new garments. Use photorealistic premium studio catalogue photography on seamless pure white with soft neutral grounding shadows. Both adult models same height, same body, hairstyle and outfit scale; each entirely inside its own equal half, with ample white margins and a wide white gutter. Head, hands, full garments, trailing hems and shoes fully visible. No other people, no cropped neighbour fragments, no labels, no text, no watermarks. Do not merge the two views. The left view reproduces the supplied front design, the right is an imagined reverse concept. Landscape sheet, balanced equal left/right panels.",
+    "frontProvenance": "AI studio front",
+    "backProvenance": "AI concept back",
+    "sourceWidth": 1774,
+    "sourceHeight": 887,
+    "views": [
+      {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 887,
+          "height": 887
+        },
+        "provenance": "AI studio front"
+      },
+      {
+        "label": "Back",
+        "crop": {
+          "x": 887,
+          "y": 0,
+          "width": 887,
+          "height": 887
+        },
+        "provenance": "AI concept back"
+      }
+    ]
+  },
+  {
+    "id": "ethnic-03",
+    "source": "assets/products/ethnic-03-sheet.webp",
+    "prompt": "Use case: product-mockup / precise-object-edit. Create ONE polished ecommerce fashion turnaround sheet for ONLY the outfit in the following reference panel: THIRD photograph at TOP RIGHT: adult woman wearing a long open lavender draped jacket, a pale embellished cropped top and matching wide-leg lavender leaf-print trousers; preserve the longline open coat and trouser silhouette. Input is a six-photo design range; select ONLY that specified panel, discard all other designs. Exactly TWO full-body views side-by-side: faithful FRONT view on LEFT and a plausible matching BACK view on RIGHT of the SAME adult woman and outfit. Keep the exact lavender/ivory palette, original print shapes and garment silhouette, hems, construction direction and accessories. Rear view must be a restrained design continuation; no arbitrary added bows, zips, logos or new garments. Use photorealistic premium studio catalogue photography on seamless pure white with soft neutral grounding shadows. Both adult models same height, same body, hairstyle and outfit scale; each entirely inside its own equal half, with ample white margins and a wide white gutter. Head, hands, full garments, trailing hems and shoes fully visible. No other people, no cropped neighbour fragments, no labels, no text, no watermarks. Do not merge the two views. The left view reproduces the supplied front design, the right is an imagined reverse concept. Landscape sheet, balanced equal left/right panels.",
+    "frontProvenance": "AI studio front",
+    "backProvenance": "AI concept back",
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "views": [
+      {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI studio front"
+      },
+      {
+        "label": "Back",
+        "crop": {
+          "x": 768,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI concept back"
+      }
+    ]
+  },
+  {
+    "id": "ethnic-04",
+    "source": "assets/products/ethnic-04-sheet.webp",
+    "prompt": "Use case: product-mockup / precise-object-edit. Create ONE polished ecommerce fashion turnaround sheet for ONLY the outfit in the following reference panel: FOURTH photograph at BOTTOM LEFT: adult woman in a lavender cape-like open long-sleeve draped jacket, a light embellished crop top and wide-leg lavender leaf-print trousers; preserve the very voluminous cuffed drape sleeves and soft long jacket silhouette. Input is a six-photo design range; select ONLY that specified panel, discard all other designs. Exactly TWO full-body views side-by-side: faithful FRONT view on LEFT and a plausible matching BACK view on RIGHT of the SAME adult woman and outfit. Keep the exact lavender/ivory palette, original print shapes and garment silhouette, hems, construction direction and accessories. Rear view must be a restrained design continuation; no arbitrary added bows, zips, logos or new garments. Use photorealistic premium studio catalogue photography on seamless pure white with soft neutral grounding shadows. Both adult models same height, same body, hairstyle and outfit scale; each entirely inside its own equal half, with ample white margins and a wide white gutter. Head, hands, full garments, trailing hems and shoes fully visible. No other people, no cropped neighbour fragments, no labels, no text, no watermarks. Do not merge the two views. The left view reproduces the supplied front design, the right is an imagined reverse concept. Landscape sheet, balanced equal left/right panels.",
+    "frontProvenance": "AI studio front",
+    "backProvenance": "AI concept back",
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "views": [
+      {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI studio front"
+      },
+      {
+        "label": "Back",
+        "crop": {
+          "x": 768,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI concept back"
+      }
+    ]
+  },
+  {
+    "id": "ethnic-05",
+    "source": "assets/products/ethnic-05-sheet.webp",
+    "prompt": "Use case: product-mockup / precise-object-edit. Create ONE polished ecommerce fashion turnaround sheet for ONLY the outfit in the following reference panel: FIFTH photograph at BOTTOM CENTRE: adult woman with sunglasses in a sleeveless lavender floral-print asymmetrical crop top with side waist cutout and a long asymmetric lavender leaf-print draped lower skirt/trouser silhouette with a floral side train; preserve exact asymmetric neckline, motifs, waist and trailing drape. Input is a six-photo design range; select ONLY that specified panel, discard all other designs. Exactly TWO full-body views side-by-side: faithful FRONT view on LEFT and a plausible matching BACK view on RIGHT of the SAME adult woman and outfit. Keep the exact lavender/ivory palette, original print shapes and garment silhouette, hems, construction direction and accessories. Rear view must be a restrained design continuation; no arbitrary added bows, zips, logos or new garments. Use photorealistic premium studio catalogue photography on seamless pure white with soft neutral grounding shadows. Both adult models same height, same body, hairstyle and outfit scale; each entirely inside its own equal half, with ample white margins and a wide white gutter. Head, hands, full garments, trailing hems and shoes fully visible. No other people, no cropped neighbour fragments, no labels, no text, no watermarks. Do not merge the two views. The left view reproduces the supplied front design, the right is an imagined reverse concept. Landscape sheet, balanced equal left/right panels.",
+    "frontProvenance": "AI studio front",
+    "backProvenance": "AI concept back",
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "views": [
+      {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI studio front"
+      },
+      {
+        "label": "Back",
+        "crop": {
+          "x": 768,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI concept back"
+      }
+    ]
+  },
+  {
+    "id": "ethnic-06",
+    "source": "assets/products/ethnic-06-sheet.webp",
+    "prompt": "Use case: product-mockup / precise-object-edit. Create ONE polished ecommerce fashion turnaround sheet for ONLY the outfit in the following reference panel: SIXTH photograph at BOTTOM RIGHT: adult woman in lavender leaf-print sculptural large butterfly/puff-sleeve cropped top, and a high-low layered asymmetric flowing skirt, matching lavender hue, sandals and loose tied-back hair; preserve the large architectural sleeves and dramatic ruffled skirt. Input is a six-photo design range; select ONLY that specified panel, discard all other designs. Exactly TWO full-body views side-by-side: faithful FRONT view on LEFT and a plausible matching BACK view on RIGHT of the SAME adult woman and outfit. Keep the exact lavender/ivory palette, original print shapes and garment silhouette, hems, construction direction and accessories. Rear view must be a restrained design continuation; no arbitrary added bows, zips, logos or new garments. Use photorealistic premium studio catalogue photography on seamless pure white with soft neutral grounding shadows. Both adult models same height, same body, hairstyle and outfit scale; each entirely inside its own equal half, with ample white margins and a wide white gutter. Head, hands, full garments, trailing hems and shoes fully visible. No other people, no cropped neighbour fragments, no labels, no text, no watermarks. Do not merge the two views. The left view reproduces the supplied front design, the right is an imagined reverse concept. Landscape sheet, balanced equal left/right panels.",
+    "frontProvenance": "AI studio front",
+    "backProvenance": "AI concept back",
+    "sourceWidth": 1536,
+    "sourceHeight": 1024,
+    "views": [
+      {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI studio front"
+      },
+      {
+        "label": "Back",
+        "crop": {
+          "x": 768,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI concept back"
+      }
+    ]
+  }
+]

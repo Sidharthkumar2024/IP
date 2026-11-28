@@ -1,0 +1,8 @@
+{
+  "id": "ethnic-reference-study",
+  "source": "assets/ethnic-reference-study.webp",
+  "prompt": "Use case: precise-object-edit / text removal. Edit target is the supplied lavender fashion reference collage. Remove the large heading 'Mood Board' at the very top, including its gray rectangular highlight/background. Leave NO replacement title or new text. Fill that heading area with clean white matching the surrounding sheet. Preserve the collage itself: every original lavender fabric photo, dress, texture, colour swatch, its placement, scale, boundaries, subtle colours and all other artwork details unchanged. Do not redesign or regenerate the dresses, do not add or remove collage panels, do not add any new words or labels. Maintain the same horizontal sheet proportions and arrangement; clean finished reference sheet with an empty plain top margin.",
+  "provenance": "Heading removed with built-in Imagegen; original reference collage retained separately",
+  "sourceWidth": 1507,
+  "sourceHeight": 1044
+}

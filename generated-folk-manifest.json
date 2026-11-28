@@ -1,0 +1,150 @@
+{
+  "generator": "built-in image_gen.imagegen",
+  "reference": "public/assets/folk-fusion.webp",
+  "products": [
+    {
+      "id": "folk-01",
+      "prompt": "Use case: precise-object-edit.\nAsset type: a clean two-view fashion turnaround sheet for a portfolio website.\nInput image: the supplied Folk Fusion collection illustration is the source reference. Select ONLY the specified one outfit/model; all other models are neighboring artwork and MUST disappear.\nPrimary request: create exactly TWO full-body illustrations of the SAME WOMAN wearing the SAME specified outfit: FRONT VIEW ON THE LEFT and BACK VIEW ON THE RIGHT. Treat this as front cleanup and a plausible matching rear concept, not a new fashion design.\nComposition: landscape 1536 by 1024 sheet, pure white background, two EQUAL WIDTH halves. One complete figure centered wholly in the left half; the matching rear figure centered wholly in the right half. Generous clean white gutter at the exact center. Equal scale and baseline. Both heads, hands and shoes fully visible with white margin, no clipping. No figure or garment crosses the midpoint. Exactly two figures, no extra body parts or neighbors.\nStyle/medium: faithfully match the original polished digital fashion illustration, fine dark garment outlines, soft dimensional shading, elegant elongated female fashion proportions, dark hair in a low bun, rich burgundy and magenta palette. Keep the front silhouette, construction, folds and motif placement of the selected reference outfit.\nRear concept: infer a restrained, believable rear of that same garment with matching material, lengths, fullness, motif language and color blocking. Do not invent cutouts, zips, pockets, bows or additional layers not supported by the original.\nText: none. No labels, arrows, borders, watermark, logos or caption. No scene, no props, no shadows beyond a very subtle ground contact.\nSelected source outfit: The FIRST / LEFTMOST model out of six: burgundy balloon-sleeve bomber jacket with gathered cuffs and hem; simple magenta inner top; asymmetric magenta wrap skirt panel with a dark stylized botanical flower near its lower side, layered over a burgundy pleated midi skirt; pink geometric spiral emblem on the jacket; burgundy ankle-strap heeled sandals. Preserve this bomber, skirt layering and botanical/geometric motif layout exactly in the front.",
+      "originalReference": "public/assets/folk-fusion.webp",
+      "webpPath": "public/assets/products/folk-01-sheet.webp",
+      "frontProvenance": "AI-refined front based on the original portfolio illustration",
+      "backProvenance": "AI-generated back concept inferred from the original front",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "frontCrop": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "backCrop": {
+        "x": 768,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "encoding": "Full generated image encoded as WebP; no cropping, retouching or compositing",
+      "visualQA": "Passed: two full-body figures; front left/back right; white gutter; no neighboring figures, text, or cut-off heads/shoes"
+    },
+    {
+      "id": "folk-02",
+      "prompt": "Use case: precise-object-edit.\nAsset type: a clean two-view fashion turnaround sheet for a portfolio website.\nInput image: the supplied Folk Fusion collection illustration is the source reference. Select ONLY the specified one outfit/model; all other models are neighboring artwork and MUST disappear.\nPrimary request: create exactly TWO full-body illustrations of the SAME WOMAN wearing the SAME specified outfit: FRONT VIEW ON THE LEFT and BACK VIEW ON THE RIGHT. Treat this as front cleanup and a plausible matching rear concept, not a new fashion design.\nComposition: landscape 1536 by 1024 sheet, pure white background, two EQUAL WIDTH halves. One complete figure centered wholly in the left half; the matching rear figure centered wholly in the right half. Generous clean white gutter at the exact center. Equal scale and baseline. Both heads, hands and shoes fully visible with white margin, no clipping. No figure or garment crosses the midpoint. Exactly two figures, no extra body parts or neighbors.\nStyle/medium: faithfully match the original polished digital fashion illustration, fine dark garment outlines, soft dimensional shading, elegant elongated female fashion proportions, dark hair in a low bun, rich burgundy and magenta palette. Keep the front silhouette, construction, folds and motif placement of the selected reference outfit.\nRear concept: infer a restrained, believable rear of that same garment with matching material, lengths, fullness, motif language and color blocking. Do not invent cutouts, zips, pockets, bows or additional layers not supported by the original.\nText: none. No labels, arrows, borders, watermark, logos or caption. No scene, no props, no shadows beyond a very subtle ground contact.\nSelected source outfit: The SECOND model from the left out of six: a collared button-front asymmetric high-low shirt dress. Burgundy central body/front placket, magenta pointed collar and wide elbow-length sleeves, a dark leaf motif on the left sleeve in the image, and long pink stylized flower stems near the lower burgundy panel. Keep the original loose A-line cut, diagonal high-low hem and burgundy ankle-strap heeled sandals. Do not borrow the other five outfits.",
+      "originalReference": "public/assets/folk-fusion.webp",
+      "webpPath": "public/assets/products/folk-02-sheet.webp",
+      "frontProvenance": "AI-refined front based on the original portfolio illustration",
+      "backProvenance": "AI-generated back concept inferred from the original front",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "frontCrop": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "backCrop": {
+        "x": 768,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "encoding": "Full generated image encoded as WebP; no cropping, retouching or compositing",
+      "visualQA": "Passed: two full-body figures; front left/back right; white gutter; no neighboring figures, text, or cut-off heads/shoes"
+    },
+    {
+      "id": "folk-03",
+      "prompt": "Use case: precise-object-edit.\nAsset type: a clean two-view fashion turnaround sheet for a portfolio website.\nInput image: the supplied Folk Fusion collection illustration is the source reference. Select ONLY the specified one outfit/model; all other models are neighboring artwork and MUST disappear.\nPrimary request: create exactly TWO full-body illustrations of the SAME WOMAN wearing the SAME specified outfit: FRONT VIEW ON THE LEFT and BACK VIEW ON THE RIGHT. Treat this as front cleanup and a plausible matching rear concept, not a new fashion design.\nComposition: landscape 1536 by 1024 sheet, pure white background, two EQUAL WIDTH halves. One complete figure centered wholly in the left half; the matching rear figure centered wholly in the right half. Generous clean white gutter at the exact center. Equal scale and baseline. Both heads, hands and shoes fully visible with white margin, no clipping. No figure or garment crosses the midpoint. Exactly two figures, no extra body parts or neighbors.\nStyle/medium: faithfully match the original polished digital fashion illustration, fine dark garment outlines, soft dimensional shading, elegant elongated female fashion proportions, dark hair in a low bun, rich burgundy and magenta palette. Keep the front silhouette, construction, folds and motif placement of the selected reference outfit.\nRear concept: infer a restrained, believable rear of that same garment with matching material, lengths, fullness, motif language and color blocking. Do not invent cutouts, zips, pockets, bows or additional layers not supported by the original.\nText: none. No labels, arrows, borders, watermark, logos or caption. No scene, no props, no shadows beyond a very subtle ground contact.\nSelected source outfit: The THIRD model from the left out of six: a sleeveless burgundy angled overlapping wrap vest with pointed asymmetric hem and pink geometric spiral motif, over a magenta elbow-length top; magenta voluminous harem/dhoti trousers gathered at ankles with small dark Warli human motifs along the lower trouser leg; burgundy ankle-strap heels. Preserve the sharply angled vest panels, pink underlayer and full harem trousers in the front.",
+      "originalReference": "public/assets/folk-fusion.webp",
+      "webpPath": "public/assets/products/folk-03-sheet.webp",
+      "frontProvenance": "AI-refined front based on the original portfolio illustration",
+      "backProvenance": "AI-generated back concept inferred from the original front",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "frontCrop": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "backCrop": {
+        "x": 768,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "encoding": "Full generated image encoded as WebP; no cropping, retouching or compositing",
+      "visualQA": "Passed: two full-body figures; front left/back right; white gutter; no neighboring figures, text, or cut-off heads/shoes"
+    },
+    {
+      "id": "folk-04",
+      "prompt": "Use case: precise-object-edit.\nAsset type: a clean two-view fashion turnaround sheet for a portfolio website.\nInput image: the supplied Folk Fusion collection illustration is the source reference. Select ONLY the specified one outfit/model; all other models are neighboring artwork and MUST disappear.\nPrimary request: create exactly TWO full-body illustrations of the SAME WOMAN wearing the SAME specified outfit: FRONT VIEW ON THE LEFT and BACK VIEW ON THE RIGHT. Treat this as front cleanup and a plausible matching rear concept, not a new fashion design.\nComposition: landscape 1536 by 1024 sheet, pure white background, two EQUAL WIDTH halves. One complete figure centered wholly in the left half; the matching rear figure centered wholly in the right half. Generous clean white gutter at the exact center. Equal scale and baseline. Both heads, hands and shoes fully visible with white margin, no clipping. No figure or garment crosses the midpoint. Exactly two figures, no extra body parts or neighbors.\nStyle/medium: faithfully match the original polished digital fashion illustration, fine dark garment outlines, soft dimensional shading, elegant elongated female fashion proportions, dark hair in a low bun, rich burgundy and magenta palette. Keep the front silhouette, construction, folds and motif placement of the selected reference outfit.\nRear concept: infer a restrained, believable rear of that same garment with matching material, lengths, fullness, motif language and color blocking. Do not invent cutouts, zips, pockets, bows or additional layers not supported by the original.\nText: none. No labels, arrows, borders, watermark, logos or caption. No scene, no props, no shadows beyond a very subtle ground contact.\nSelected source outfit: The FOURTH model from the left out of six: a flowing magenta asymmetric draped poncho dress, wide soft boat neckline, cascading diagonal hem and dark burgundy underlayer visible at the lower edge. A dark sun/spiral motif on the upper left sleeve area in the picture and dark stylized botanical flower/leaves on the lower front right area. Bare legs and burgundy ankle-strap heeled sandals. Preserve the original one-piece draped dress silhouette and its two recognizable motifs in the front.",
+      "originalReference": "public/assets/folk-fusion.webp",
+      "webpPath": "public/assets/products/folk-04-sheet.webp",
+      "frontProvenance": "AI-refined front based on the original portfolio illustration",
+      "backProvenance": "AI-generated back concept inferred from the original front",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "frontCrop": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "backCrop": {
+        "x": 768,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "encoding": "Full generated image encoded as WebP; no cropping, retouching or compositing",
+      "visualQA": "Passed: two full-body figures; front left/back right; white gutter; no neighboring figures, text, or cut-off heads/shoes"
+    },
+    {
+      "id": "folk-05",
+      "prompt": "Use case: precise-object-edit.\nAsset type: a clean two-view fashion turnaround sheet for a portfolio website.\nInput image: the supplied Folk Fusion collection illustration is the source reference. Select ONLY the specified one outfit/model; all other models are neighboring artwork and MUST disappear.\nPrimary request: create exactly TWO full-body illustrations of the SAME WOMAN wearing the SAME specified outfit: FRONT VIEW ON THE LEFT and BACK VIEW ON THE RIGHT. Treat this as front cleanup and a plausible matching rear concept, not a new fashion design.\nComposition: landscape 1536 by 1024 sheet, pure white background, two EQUAL WIDTH halves. One complete figure centered wholly in the left half; the matching rear figure centered wholly in the right half. Generous clean white gutter at the exact center. Equal scale and baseline. Both heads, hands and shoes fully visible with white margin, no clipping. No figure or garment crosses the midpoint. Exactly two figures, no extra body parts or neighbors.\nStyle/medium: faithfully match the original polished digital fashion illustration, fine dark garment outlines, soft dimensional shading, elegant elongated female fashion proportions, dark hair in a low bun, rich burgundy and magenta palette. Keep the front silhouette, construction, folds and motif placement of the selected reference outfit.\nRear concept: infer a restrained, believable rear of that same garment with matching material, lengths, fullness, motif language and color blocking. Do not invent cutouts, zips, pockets, bows or additional layers not supported by the original.\nText: none. No labels, arrows, borders, watermark, logos or caption. No scene, no props, no shadows beyond a very subtle ground contact.\nSelected source outfit: The FIFTH model from the left out of six: sleeveless deep-burgundy V-neck inner bodice with a magenta diagonal asymmetric wrap tank panel sweeping from one shoulder across the front waist and ending in a point at the hip; dark geometric spiral emblem on that magenta panel. Burgundy calf-length wide culottes, with a tall magenta botanical flower motif on one lower leg, and burgundy ankle-strap heels. Preserve this sleeveless wrap top and culottes; do not change it to a dress or poncho.",
+      "originalReference": "public/assets/folk-fusion.webp",
+      "webpPath": "public/assets/products/folk-05-sheet.webp",
+      "frontProvenance": "AI-refined front based on the original portfolio illustration",
+      "backProvenance": "AI-generated back concept inferred from the original front",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "frontCrop": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "backCrop": {
+        "x": 768,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "encoding": "Full generated image encoded as WebP; no cropping, retouching or compositing",
+      "visualQA": "Passed: two full-body figures; front left/back right; white gutter; no neighboring figures, text, or cut-off heads/shoes"
+    },
+    {
+      "id": "folk-06",
+      "prompt": "Use case: precise-object-edit.\nAsset type: a clean two-view fashion turnaround sheet for a portfolio website.\nInput image: the supplied Folk Fusion collection illustration is the source reference. Select ONLY the specified one outfit/model; all other models are neighboring artwork and MUST disappear.\nPrimary request: create exactly TWO full-body illustrations of the SAME WOMAN wearing the SAME specified outfit: FRONT VIEW ON THE LEFT and BACK VIEW ON THE RIGHT. Treat this as front cleanup and a plausible matching rear concept, not a new fashion design.\nComposition: landscape 1536 by 1024 sheet, pure white background, two EQUAL WIDTH halves. One complete figure centered wholly in the left half; the matching rear figure centered wholly in the right half. Generous clean white gutter at the exact center. Equal scale and baseline. Both heads, hands and shoes fully visible with white margin, no clipping. No figure or garment crosses the midpoint. Exactly two figures, no extra body parts or neighbors.\nStyle/medium: faithfully match the original polished digital fashion illustration, fine dark garment outlines, soft dimensional shading, elegant elongated female fashion proportions, dark hair in a low bun, rich burgundy and magenta palette. Keep the front silhouette, construction, folds and motif placement of the selected reference outfit.\nRear concept: infer a restrained, believable rear of that same garment with matching material, lengths, fullness, motif language and color blocking. Do not invent cutouts, zips, pockets, bows or additional layers not supported by the original.\nText: none. No labels, arrows, borders, watermark, logos or caption. No scene, no props, no shadows beyond a very subtle ground contact.\nSelected source outfit: The SIXTH / RIGHTMOST model out of six: magenta asymmetric draped cape top with a wide boat neckline, a dark spiral sun motif near the upper front left, sweeping diagonal lower edge, worn over burgundy wide-leg cropped palazzo trousers with small pink Warli human motifs on one lower leg. Burgundy ankle-strap heeled sandals. Preserve the short cape-top silhouette and separate flowing trouser legs; it is a two-piece outfit, not the fourth model's poncho dress.",
+      "originalReference": "public/assets/folk-fusion.webp",
+      "webpPath": "public/assets/products/folk-06-sheet.webp",
+      "frontProvenance": "AI-refined front based on the original portfolio illustration",
+      "backProvenance": "AI-generated back concept inferred from the original front",
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "frontCrop": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "backCrop": {
+        "x": 768,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "encoding": "Full generated image encoded as WebP; no cropping, retouching or compositing",
+      "visualQA": "Passed: two full-body figures; front left/back right; white gutter; no neighboring figures, text, or cut-off heads/shoes"
+    }
+  ]
+}

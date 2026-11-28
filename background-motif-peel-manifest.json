@@ -1,0 +1,113 @@
+{
+  "generator": "built-in image_gen.imagegen",
+  "products": [
+    {
+      "id": "motif-01",
+      "source": "assets/products/backgrounds/motif-01-front.webp",
+      "backdropColor": "#eee8e0",
+      "exactPrompt": "Use case: precise-object-edit.\nAsset type: single-front fashion portfolio portrait with a premium studio backdrop.\nPrimary request: change the background and isolate the selected FRONT woman, while preserving her existing design. Output ONE full-body FRONT fashion illustration only, centered on a portrait canvas ideally 1200 by 1600 (3:4). Keep the entire head, hair, hands, every garment edge, shoes, hems and any train visible, with approximately 8-10 percent breathing room. Do not crop, cover or redesign any part of the outfit.\nInput role: supplied local fashion illustration is the edit target. Preserve the selected woman's exact facial features, hair, front pose, body proportions, garment silhouette, panel construction, folds, ornamental motif shapes/placement/scale and colors. Match the original polished digital fashion illustration medium and fine outlined/shaded finish; do not convert her into a photo or change the clothing.\nScene/backdrop: a quiet premium plaster studio wall and matching floor, softly lit with a faint arch-shaped wash of natural light and a soft grounding shadow beneath the shoes. Understated tonal texture and architectural depth; no busy scenery. Keep strong separation between the garment and the backdrop. Only the backdrop should be newly composed.\nConstraints: exactly one woman; no rear-view woman, no neighboring outfit, no duplicated limbs or hands. No props, furniture, plants, writing, labels, logos, frames or watermark.\nSelected front and palette details: From the original TWO-WOMAN sheet select ONLY THE LEFT FRONT WOMAN. She wears an ivory asymmetric wrap jacket with a black geometric/rosette band on the diagonal lapel and broad sleeve cuffs, a single dark button, black gathered dhoti trousers and black strappy platform heels; dark hair in a high messy bun and arms relaxed at her sides. Keep this outfit, front pose and face precisely. Remove the right rear woman completely. Backdrop: neutral warm ivory/cream plaster and floor, base approximately #eee8e0.",
+      "originalReference": "public/assets/motif-monochrome.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": "Passed: one complete front woman, retained outfit/pose/motif colors and illustrated finish; quiet studio wall/floor; head, shoes, hems and train visible; no rear figure, text, props or stray neighbors",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "encoding": "Full generated image encoded to WebP only; no raster retouching, cropping, resizing or compositing"
+    },
+    {
+      "id": "motif-02",
+      "source": "assets/products/backgrounds/motif-02-front.webp",
+      "backdropColor": "#f1e5e3",
+      "exactPrompt": "Use case: precise-object-edit.\nAsset type: single-front fashion portfolio portrait with a premium studio backdrop.\nPrimary request: change the background and isolate the selected FRONT woman, while preserving her existing design. Output ONE full-body FRONT fashion illustration only, centered on a portrait canvas ideally 1200 by 1600 (3:4). Keep the entire head, hair, hands, every garment edge, shoes, hems and any train visible, with approximately 8-10 percent breathing room. Do not crop, cover or redesign any part of the outfit.\nInput role: supplied local fashion illustration is the edit target. Preserve the selected woman's exact facial features, hair, front pose, body proportions, garment silhouette, panel construction, folds, ornamental motif shapes/placement/scale and colors. Match the original polished digital fashion illustration medium and fine outlined/shaded finish; do not convert her into a photo or change the clothing.\nScene/backdrop: a quiet premium plaster studio wall and matching floor, softly lit with a faint arch-shaped wash of natural light and a soft grounding shadow beneath the shoes. Understated tonal texture and architectural depth; no busy scenery. Keep strong separation between the garment and the backdrop. Only the backdrop should be newly composed.\nConstraints: exactly one woman; no rear-view woman, no neighboring outfit, no duplicated limbs or hands. No props, furniture, plants, writing, labels, logos, frames or watermark.\nSelected front and palette details: From the original TWO-WOMAN sheet select ONLY THE LEFT FRONT WOMAN. She wears a voluminous ivory cape-style jacket with burgundy repeating ornamental motifs and cream borders, a cream inner top and long flowing cream trousers with pale platform heels. Keep her hands tucked in the jacket's openings/pockets, her high dark messy bun, earrings, original face and pose. Remove the right rear woman completely. Backdrop: warm ivory plaster with a very subtle blush undertone, base approximately #f1e5e3; preserve the deep burgundy/ivory outfit colors.",
+      "originalReference": "public/assets/motif-burgundy.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": "Passed: one complete front woman, retained outfit/pose/motif colors and illustrated finish; quiet studio wall/floor; head, shoes, hems and train visible; no rear figure, text, props or stray neighbors",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "encoding": "Full generated image encoded to WebP only; no raster retouching, cropping, resizing or compositing"
+    },
+    {
+      "id": "motif-03",
+      "source": "assets/products/backgrounds/motif-03-front.webp",
+      "backdropColor": "#eee8e0",
+      "exactPrompt": "Use case: precise-object-edit.\nAsset type: single-front fashion portfolio portrait with a premium studio backdrop.\nPrimary request: change the background and isolate the selected FRONT woman, while preserving her existing design. Output ONE full-body FRONT fashion illustration only, centered on a portrait canvas ideally 1200 by 1600 (3:4). Keep the entire head, hair, hands, every garment edge, shoes, hems and any train visible, with approximately 8-10 percent breathing room. Do not crop, cover or redesign any part of the outfit.\nInput role: supplied local fashion illustration is the edit target. Preserve the selected woman's exact facial features, hair, front pose, body proportions, garment silhouette, panel construction, folds, ornamental motif shapes/placement/scale and colors. Match the original polished digital fashion illustration medium and fine outlined/shaded finish; do not convert her into a photo or change the clothing.\nScene/backdrop: a quiet premium plaster studio wall and matching floor, softly lit with a faint arch-shaped wash of natural light and a soft grounding shadow beneath the shoes. Understated tonal texture and architectural depth; no busy scenery. Keep strong separation between the garment and the backdrop. Only the backdrop should be newly composed.\nConstraints: exactly one woman; no rear-view woman, no neighboring outfit, no duplicated limbs or hands. No props, furniture, plants, writing, labels, logos, frames or watermark.\nSelected front and palette details: From the original TWO-WOMAN sheet select ONLY THE LEFT FRONT WOMAN. She wears a black-and-ivory ornate printed bomber jacket with broad balloon sleeves and black cuffs, an ivory structured corset, a matching asymmetric wrapped/draped skirt with a thigh opening, and black knee-high pointed heeled boots. Her hands stay in the bomber pockets, dark center-parted hair pulled back, original earrings, face and pose. Remove the right rear woman completely. Backdrop: neutral warm ivory/cream plaster and floor, base approximately #eee8e0. Keep all draped skirt edges and boots visible.",
+      "originalReference": "public/assets/motif-bomber.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": "Passed: one complete front woman, retained outfit/pose/motif colors and illustrated finish; quiet studio wall/floor; head, shoes, hems and train visible; no rear figure, text, props or stray neighbors",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "encoding": "Full generated image encoded to WebP only; no raster retouching, cropping, resizing or compositing"
+    },
+    {
+      "id": "motif-04",
+      "source": "assets/products/backgrounds/motif-04-front.webp",
+      "backdropColor": "#f1e5e3",
+      "exactPrompt": "Use case: precise-object-edit.\nAsset type: single-front fashion portfolio portrait with a premium studio backdrop.\nPrimary request: change the background and isolate the selected FRONT woman, while preserving her existing design. Output ONE full-body FRONT fashion illustration only, centered on a portrait canvas ideally 1200 by 1600 (3:4). Keep the entire head, hair, hands, every garment edge, shoes, hems and any train visible, with approximately 8-10 percent breathing room. Do not crop, cover or redesign any part of the outfit.\nInput role: supplied local fashion illustration is the edit target. Preserve the selected woman's exact facial features, hair, front pose, body proportions, garment silhouette, panel construction, folds, ornamental motif shapes/placement/scale and colors. Match the original polished digital fashion illustration medium and fine outlined/shaded finish; do not convert her into a photo or change the clothing.\nScene/backdrop: a quiet premium plaster studio wall and matching floor, softly lit with a faint arch-shaped wash of natural light and a soft grounding shadow beneath the shoes. Understated tonal texture and architectural depth; no busy scenery. Keep strong separation between the garment and the backdrop. Only the backdrop should be newly composed.\nConstraints: exactly one woman; no rear-view woman, no neighboring outfit, no duplicated limbs or hands. No props, furniture, plants, writing, labels, logos, frames or watermark.\nSelected front and palette details: From the original TWO-WOMAN sheet select ONLY THE LEFT FRONT WOMAN. She wears an ivory voluminous cape jacket with pink-and-black ornamental rose motifs in vertical repeats and black piping, an ivory inner wrap/crop top, and ivory wide palazzo trousers with matching pink/black floral motifs at the hems and matching pointed heels. Keep her hands in the jacket pockets/openings, dark loose high bun, pink earrings, original face and pose. Remove the right rear woman completely. Backdrop: warm ivory plaster with a very subtle blush undertone, base approximately #f1e5e3. Preserve every pink and black motif and the full trouser silhouette.",
+      "originalReference": "public/assets/motif-rose.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": "Passed: one complete front woman, retained outfit/pose/motif colors and illustrated finish; quiet studio wall/floor; head, shoes, hems and train visible; no rear figure, text, props or stray neighbors",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "encoding": "Full generated image encoded to WebP only; no raster retouching, cropping, resizing or compositing"
+    },
+    {
+      "id": "motif-05",
+      "source": "assets/products/backgrounds/motif-05-front.webp",
+      "backdropColor": "#eee8e0",
+      "exactPrompt": "Use case: precise-object-edit.\nAsset type: single-front fashion portfolio portrait with a premium studio backdrop.\nPrimary request: change the background and isolate the selected FRONT woman, while preserving her existing design. Output ONE full-body FRONT fashion illustration only, centered on a portrait canvas ideally 1200 by 1600 (3:4). Keep the entire head, hair, hands, every garment edge, shoes, hems and any train visible, with approximately 8-10 percent breathing room. Do not crop, cover or redesign any part of the outfit.\nInput role: supplied local fashion illustration is the edit target. Preserve the selected woman's exact facial features, hair, front pose, body proportions, garment silhouette, panel construction, folds, ornamental motif shapes/placement/scale and colors. Match the original polished digital fashion illustration medium and fine outlined/shaded finish; do not convert her into a photo or change the clothing.\nScene/backdrop: a quiet premium plaster studio wall and matching floor, softly lit with a faint arch-shaped wash of natural light and a soft grounding shadow beneath the shoes. Understated tonal texture and architectural depth; no busy scenery. Keep strong separation between the garment and the backdrop. Only the backdrop should be newly composed.\nConstraints: exactly one woman; no rear-view woman, no neighboring outfit, no duplicated limbs or hands. No props, furniture, plants, writing, labels, logos, frames or watermark.\nSelected front and palette details: From the original TWO-WOMAN sheet select ONLY THE LEFT FRONT WOMAN. She wears an ivory fitted and elaborately draped floor-length gown with a sweeping train and a black ornamental printed insert, a matching black-and-ivory cropped jacket with dramatic balloon sleeves and cream cuffs, long black gloves and pointed black heels. Keep the original low dark bun, black earrings, face, poised front stance, black-gloved hands at sides and precise draped construction. Remove the right rear woman completely. Backdrop: neutral warm ivory/cream plaster and floor, base approximately #eee8e0. Include the ENTIRE gown train extending to the side within the canvas with clear margins.",
+      "originalReference": "public/assets/motif-couture.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": "Passed: one complete front woman, retained outfit/pose/motif colors and illustrated finish; quiet studio wall/floor; head, shoes, hems and train visible; no rear figure, text, props or stray neighbors",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "encoding": "Full generated image encoded to WebP only; no raster retouching, cropping, resizing or compositing"
+    },
+    {
+      "id": "peel-01",
+      "source": "assets/products/backgrounds/peel-01-front.webp",
+      "backdropColor": "#f2ebdd",
+      "exactPrompt": "Use case: precise-object-edit.\nAsset type: single-front fashion portfolio portrait with a premium studio backdrop.\nPrimary request: change the background and isolate the selected FRONT woman, while preserving her existing design. Output ONE full-body FRONT fashion illustration only, centered on a portrait canvas ideally 1200 by 1600 (3:4). Keep the entire head, hair, hands, every garment edge, shoes, hems and any train visible, with approximately 8-10 percent breathing room. Do not crop, cover or redesign any part of the outfit.\nInput role: supplied local fashion illustration is the edit target. Preserve the selected woman's exact facial features, hair, front pose, body proportions, garment silhouette, panel construction, folds, ornamental motif shapes/placement/scale and colors. Match the original polished digital fashion illustration medium and fine outlined/shaded finish; do not convert her into a photo or change the clothing.\nScene/backdrop: a quiet premium plaster studio wall and matching floor, softly lit with a faint arch-shaped wash of natural light and a soft grounding shadow beneath the shoes. Understated tonal texture and architectural depth; no busy scenery. Keep strong separation between the garment and the backdrop. Only the backdrop should be newly composed.\nConstraints: exactly one woman; no rear-view woman, no neighboring outfit, no duplicated limbs or hands. No props, furniture, plants, writing, labels, logos, frames or watermark.\nSelected front and palette details: The input already contains ONE FRONT WOMAN: preserve that exact sole model and front design. She wears a textured gold/champagne cape with a scalloped petal-like collar and edges, a pale ivory fitted underlayer, and an asymmetric gold draped skirt with a long cascading ruffled panel, plus delicate gold strappy high heels. Keep the exact original golden speckled/perforated material texture, drape, full cape width, long skirt edge, face, hair and relaxed hands. Backdrop: warm champagne/ivory studio plaster wall with a subtle organic tonal surface and soft grounding natural light, base approximately #f2ebdd. Do not add any rear view or alter the gold fabric texture.",
+      "originalReference": "public/assets/products/peel-01-front.webp",
+      "provenance": "AI-refined front with studio backdrop",
+      "visualQA": "Passed: one complete front woman, retained outfit/pose/motif colors and illustrated finish; quiet studio wall/floor; head, shoes, hems and train visible; no rear figure, text, props or stray neighbors",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "encoding": "Full generated image encoded to WebP only; no raster retouching, cropping, resizing or compositing"
+    }
+  ]
+}

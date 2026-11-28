@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#292b28">
+  <title>Moments Fashion — Ishita Priya</title>
+  <meta name="description" content="A fashion design portfolio by Ishita Priya. Explore collections shaped by Indian craft, expressive print, sculptural drapes and the natural world.">
+  <meta property="og:title" content="Moments Fashion — Ishita Priya">
+  <meta property="og:description" content="Every silhouette, a story. A selected portfolio of fashion, print and form.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/ethnic-lavender.webp">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/italiana.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/ethnic-lavender.webp" as="image">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="brand-intro" id="brand-intro" aria-hidden="true" hidden><div class="intro-brand"><span class="intro-symbol">✳</span><p class="intro-wordmark">moments<span>FASHION</span></p><p class="intro-byline">ISHITA PRIYA</p><span class="intro-progress"><span></span></span></div></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Moments Fashion home"><span class="brand-flower" aria-hidden="true">✳</span><span>moments<span class="brand-sub">F A S H I O N</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#work">The designs</a><a href="#process">The process</a><a href="#about">The designer</a></nav>
+    <button class="saved-designs" id="show-saved" aria-label="Show saved designs" aria-pressed="false"><span class="saved-heart" aria-hidden="true">♡</span><span class="saved-label">Saved</span><span id="saved-count">0</span></button>
+    <a class="header-contact" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+    <button class="menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="#work">The designs</a><a href="#process">The process</a><a href="#about">The designer</a><a href="#contact">Let’s connect ↗</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">ISHITA PRIYA / FASHION DESIGNER</p>
+        <h1 class="hero-title" id="hero-title"><span class="hero-line">Every silhouette,</span><span class="hero-line"><em>a story.</em></span></h1>
+      </div>
+      <div class="hero-introduction">
+        <p class="hero-byline">Considered details.<br>Expressive by nature.</p>
+        <p class="hero-description">A personal exploration of print, drape and the beauty of everyday inspiration. Designed by Ishita Priya.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#work">Explore the designs <span aria-hidden="true">↗</span></a><a class="hero-secondary" href="#about">Meet Ishita <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="hero-art hero-scene">
+        <div class="hero-depth-card">
+          <div class="hero-image-wrap"><img src="/assets/ethnic-lavender.webp" width="1400" height="933" alt="The complete original collection: six lavender contemporary ethnicwear looks with flowing prints and sculptural drapes" fetchpriority="high"></div>
+        </div>
+        <div class="hero-caption"><div><span class="eyebrow">FEATURED COLLECTION / THE LAVENDER EDIT</span><p>Heritage in a new light.</p></div><a class="hero-collection-link" href="#work" data-collection="ethnic">Discover the collection <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="hero-facts" aria-label="Portfolio highlights"><p>Craft. Culture. A fresh perspective.</p><div><strong>25</strong><span>Individual designs</span></div><div><strong>06</strong><span>Collections</span></div><div><strong>Women &amp; kids</strong><span>Made for self-expression</span></div></div>
+    </section>
+    <section class="work section-shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / THE DESIGN CATALOGUE</p><h2 id="work-title">Find <em>your moment.</em></h2></div><p class="section-intro">25 individual designs. Six collections. <br>Women’s and kids’ wear.</p></div>
+      <div class="gallery-toolbar"><div class="filters" role="group" aria-label="Filter designs"><button class="filter active" data-filter="all" aria-pressed="true">All designs <sup>25</sup></button><button class="filter" data-filter="women" aria-pressed="false">Women’s wear <sup>19</sup></button><button class="filter" data-filter="kids" aria-pressed="false">Kids’ wear <sup>06</sup></button></div><span class="results-count" aria-live="polite">25 DESIGNS</span><div class="catalog-view-switch" role="group" aria-label="Preview design view"><button data-card-view="front" aria-pressed="true">Front</button><button data-card-view="back" aria-pressed="false">Back</button></div></div>
+      <div class="catalog-controls"><div class="search-control"><label for="design-search">Search designs</label><div class="search-input-wrap"><span aria-hidden="true">⌕</span><input id="design-search" type="search" placeholder="Find a name, colour or collection…" autocomplete="off"></div></div><div class="select-control"><label for="collection-filter">Collection</label><select id="collection-filter"><option value="all">All collections</option><option value="ethnic">Contemporary Ethnicwear</option><option value="motif">MotifMorph CAD</option><option value="shibori">Shibori Stories</option><option value="peel">Peel to Possibility</option><option value="ocean">Ocean Whispers</option><option value="folk">Folk Fusion: Warli × Mexico</option></select></div><div class="select-control sort-control"><label for="design-sort">Sort</label><select id="design-sort"><option value="featured">Featured</option><option value="name">Name, A–Z</option></select></div></div>
+      <div class="project-grid" id="project-grid"></div>
+      <div class="catalog-empty" id="catalog-empty" hidden><span aria-hidden="true">✳</span><h3>No designs found.</h3><p>Try another name or explore the complete catalogue.</p><button class="text-link" id="reset-catalog">Reset filters <span aria-hidden="true">↗</span></button></div>
+      <div class="work-footer"><p>Each outfit is a design of its own.</p><button class="text-link" id="open-lookbook">Browse all 25 designs <span aria-hidden="true">↗</span></button></div>
+    </section>
+    <section class="process section-shell" id="process" aria-labelledby="process-title">
+      <div class="process-heading"><p class="eyebrow">02 / BEHIND THE SILHOUETTES</p><h2 id="process-title">It begins with<br><em>a little curiosity.</em></h2><p>A colour. A culture. A shape found in nature.<br>A closer look at the thinking behind the work.</p></div>
+      <div class="process-content"><div class="process-visual"><img id="process-image" src="/assets/ethnic-reference-study.webp" width="788" height="546" loading="lazy" alt="Lavender colour, texture and drape references"><span id="process-image-caption">01 / COLOUR &amp; FORM</span></div><div class="process-steps">
+        <details class="process-step" open data-process="0"><summary><span>01</span><h3>Find the feeling</h3><span class="step-icon" aria-hidden="true">+</span></summary><p>Build a visual world from colour, texture and cultural references. The lavender reference study sets the tone for an exploration of contemporary ethnicwear.</p></details>
+        <details class="process-step" data-process="1"><summary><span>02</span><h3>Follow the pattern</h3><span class="step-icon" aria-hidden="true">+</span></summary><p>Explore the way a motif repeats, shifts and changes scale. In MotifMorph CAD, surface design becomes the starting point for a complete look.</p></details>
+        <details class="process-step" data-process="2"><summary><span>03</span><h3>Give the idea form</h3><span class="step-icon" aria-hidden="true">+</span></summary><p>Move from line to silhouette. These Folk Fusion sketches explore how drape and placement bring Warli and Mexican cultural motifs into the garment.</p></details>
+      </div></div>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title"><div class="about-inner section-shell"><div class="about-monogram" aria-hidden="true">ip<span>CRAFT · CURIOSITY · CHARACTER</span></div><div class="about-copy"><p class="eyebrow">03 / MEET THE DESIGNER</p><h2 id="about-title">Ishita Priya<span>Exploring fashion.<br><em>Expressing possibility.</em></span></h2><p>Moments Fashion brings together a selection of my fashion design studies — an exploration of print, drape and silhouette, with inspiration drawn from craft, culture and the natural world.</p><p>From Shibori Stories to MotifMorph CAD, each collection is a different way of looking, imagining and creating.</p><div class="about-tags"><span>Fashion design</span><span>Surface exploration</span><span>Visual storytelling</span></div><a class="text-link light" href="https://www.behance.net/ishitapriya3" target="_blank" rel="noopener noreferrer">More of my creative world on Behance <span aria-hidden="true">↗</span></a></div></div></section>
+    <section class="contact section-shell" id="contact" aria-labelledby="contact-title"><p class="eyebrow">04 / LET’S START A CONVERSATION</p><h2 id="contact-title">Good things begin<br>with <em>a connection.</em><span class="contact-star" aria-hidden="true">✳</span></h2><div class="contact-bottom"><p>Explore the projects, exchange ideas,<br>or connect with Ishita on Behance.</p><div class="contact-actions"><a class="button button-dark" href="https://www.behance.net/ishitapriya3" target="_blank" rel="noopener noreferrer">Connect on Behance <span aria-hidden="true">↗</span></a><a class="text-link" href="/moments-fashion-selected-work.pdf" download>Download selected portfolio <span aria-hidden="true">↓</span></a><span class="download-note">10 ARTWORK SHEETS · PDF · 1.9 MB</span></div></div></section>
+  </main>
+  <footer class="site-footer"><a class="footer-wordmark" href="#home">moments<span>FASHION</span></a><p>A FASHION PORTFOLIO BY ISHITA PRIYA</p><a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
+  <dialog class="lookbook" id="lookbook" aria-labelledby="look-title"><div class="lookbook-top"><span>MOMENTS / THE DESIGN DETAILS</span><button class="close-lookbook" aria-label="Close lookbook">Close <span aria-hidden="true">×</span></button></div><div class="lookbook-body"><div class="lookbook-stage"><div class="lookbook-art"><div id="look-art-window" class="art-window"><img id="look-image" src="/assets/ethnic-lavender.webp" alt=""></div><button class="zoom-button" aria-label="Enlarge artwork" aria-pressed="false"><span aria-hidden="true">⤢</span> Enlarge</button></div><div class="product-view-controls"><div id="product-views" role="group" aria-label="Design views"></div><button class="text-link" id="show-collection">View full collection <span aria-hidden="true">↗</span></button></div><p class="view-provenance" id="view-provenance" aria-live="polite">Original artwork</p><p class="view-swipe-hint">Swipe to explore views</p></div><div class="lookbook-info"><p class="eyebrow" id="look-category"></p><h2 id="look-title"></h2><p class="look-subtitle" id="look-subtitle"></p><p id="look-description"></p><div class="look-palette" id="look-palette" aria-label="Collection colour palette"></div><dl class="design-facts" id="design-facts"></dl><div class="design-detail-actions"><button id="save-design" aria-pressed="false"><span aria-hidden="true">♡</span> Save design</button><button id="share-design"><span aria-hidden="true">↗</span> Share design</button></div><a class="button button-dark design-enquiry" id="enquire-design" href="https://www.behance.net/ishitapriya3" target="_blank" rel="noopener noreferrer">Enquire about this design <span aria-hidden="true">↗</span></a><a class="text-link" id="look-source" target="_blank" rel="noopener noreferrer">Original project <span aria-hidden="true">↗</span></a><a class="text-link look-download" href="/moments-fashion-selected-work.pdf" download>Download selected portfolio <span aria-hidden="true">↓</span></a></div></div><div class="lookbook-bottom"><button id="previous-look" aria-label="Previous design">← <span>Previous design</span></button><span id="look-count" aria-live="polite" aria-atomic="true"></span><button id="next-look" aria-label="Next design"><span>Next design</span> →</button></div></dialog>
+  <div class="catalog-toast" id="catalog-toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

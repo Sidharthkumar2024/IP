@@ -1,0 +1,13 @@
+{
+  "name": "moments-fashion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Moments Fashion — the selected fashion design portfolio of Ishita Priya",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "start": "node server.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "peel-01",
+  "tool": "built-in image_gen",
+  "source": "assets/products/peel-01-front.webp",
+  "prompt": "Use case: precise-object-edit. Asset type: isolated front fashion illustration for a portfolio website.\nInput image is the edit target: a design sheet with two golden-outfit women on the left and black technical drawings on the right.\nSelect ONLY the LEFTMOST FRONT-FACING adult woman in the reference: the golden orange-peel-textured short scalloped cape with layered rounded petal-like panels, pale inner top, gold asymmetric draped ruffle skirt with long trailing side hem and short front, and slim golden heeled sandals. Preserve her original face, hairstyle, full front pose, outfit construction, gold-speckled orange-peel texture, soft fashion-rendering style, garment drape, colours and proportions.\nCreate exactly ONE full-body FRONT figure, isolated on seamless pure white. Remove the entire rear-facing second woman, all technical drawings and every neighbouring cape/garment/body fragment. Do not generate any back view. Preserve the complete selected cape including both outer edges, head, hands, sandals and the full longest skirt hem. Keep the outfit faithful, without adding jewellery, straps, closures, motifs or other new features.\nPortrait image approximately 1024 by 1536, figure centered with ample white margin on every side and soft neutral grounding shadow. High detail, clean complete garment edges. No other figure, ghost garment edge, colour swatches, text, label, border, logo or watermark.",
+  "workspacePath": "public/assets/products/peel-01-front.webp",
+  "provenance": "AI-refined front based on original supplied artwork",
+  "generated": true,
+  "generatedKind": "front",
+  "visualQA": {
+    "figures": 1,
+    "frontOnly": true,
+    "noNeighbours": true,
+    "noTechnicalDrawings": true,
+    "completeCapeEdges": true,
+    "completeHeadAndShoes": true,
+    "completeLongestHem": true,
+    "whiteBackground": true
+  },
+  "sourceWidth": 1024,
+  "sourceHeight": 1536,
+  "crop": {
+    "x": 0,
+    "y": 0,
+    "width": 1024,
+    "height": 1536
+  },
+  "bytes": 204450
+}

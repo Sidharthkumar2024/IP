@@ -1,0 +1,133 @@
+{
+  "source": "Portfolio Development  (1).pdf",
+  "designer": "Ishita Priya",
+  "artwork": [
+    {
+      "name": "ocean-whispers",
+      "page": 76,
+      "file": "public/assets/ocean-whispers.webp",
+      "width": 1400,
+      "height": 930,
+      "bytes": 267222,
+      "user_selected": true
+    },
+    {
+      "name": "folk-fusion",
+      "page": 103,
+      "file": "public/assets/folk-fusion.webp",
+      "width": 1400,
+      "height": 700,
+      "bytes": 174020,
+      "user_selected": true
+    },
+    {
+      "name": "ethnic-lavender",
+      "page": 89,
+      "file": "public/assets/ethnic-lavender.webp",
+      "width": 1400,
+      "height": 933,
+      "bytes": 447422,
+      "user_selected": true
+    },
+    {
+      "name": "motif-couture",
+      "page": 53,
+      "file": "public/assets/motif-couture.webp",
+      "width": 1200,
+      "height": 1097,
+      "bytes": 251798,
+      "user_selected": true
+    },
+    {
+      "name": "motif-burgundy",
+      "page": 47,
+      "file": "public/assets/motif-burgundy.webp",
+      "width": 1200,
+      "height": 1150,
+      "bytes": 199110,
+      "user_selected": true
+    },
+    {
+      "name": "motif-bomber",
+      "page": 49,
+      "file": "public/assets/motif-bomber.webp",
+      "width": 1200,
+      "height": 1097,
+      "bytes": 223694,
+      "user_selected": true
+    },
+    {
+      "name": "motif-rose",
+      "page": 51,
+      "file": "public/assets/motif-rose.webp",
+      "width": 1200,
+      "height": 1097,
+      "bytes": 305456,
+      "user_selected": true
+    },
+    {
+      "name": "motif-monochrome",
+      "page": 45,
+      "file": "public/assets/motif-monochrome.webp",
+      "width": 1200,
+      "height": 1150,
+      "bytes": 118094,
+      "user_selected": true
+    },
+    {
+      "name": "shibori-stories",
+      "page": 41,
+      "file": "public/assets/shibori-stories.webp",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 428452,
+      "user_selected": true
+    },
+    {
+      "name": "peel-to-possibility",
+      "page": 27,
+      "file": "public/assets/peel-to-possibility.webp",
+      "width": 1400,
+      "height": 933,
+      "bytes": 213950,
+      "user_selected": true
+    },
+    {
+      "name": "ethnic-moodboard",
+      "page": 87,
+      "file": "public/assets/ethnic-moodboard.webp",
+      "width": 788,
+      "height": 546,
+      "bytes": 95850,
+      "user_selected": false
+    },
+    {
+      "name": "motif-rose-research",
+      "page": 50,
+      "file": "public/assets/motif-rose-research.webp",
+      "width": 882,
+      "height": 523,
+      "bytes": 126160,
+      "user_selected": false
+    },
+    {
+      "name": "folk-sketches",
+      "page": 102,
+      "file": "public/assets/folk-sketches.webp",
+      "width": 1400,
+      "height": 700,
+      "bytes": 173716,
+      "user_selected": false
+    },
+    {
+      "name": "ethnic-individual-range",
+      "page": 88,
+      "file": "public/assets/ethnic-individual-range.webp",
+      "width": 1400,
+      "height": 1050,
+      "bytes": 538752,
+      "user_selected": false,
+      "purpose": "Individual lavender design studies for the six selected collection looks"
+    }
+  ]
+}

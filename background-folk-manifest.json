@@ -1,0 +1,95 @@
+{
+  "generator": "Built-in Imagegen",
+  "products": [
+    {
+      "id": "folk-01",
+      "source": "assets/products/backgrounds/folk-01-front.webp",
+      "prompt": "Use case: precise-object-edit, background replacement for a fashion ecommerce product image. The supplied image is a paired FRONT/BACK sheet. Select ONLY the LEFT FRONT woman as the edit target. Preserve that exact front woman, face, hair, pose, garment silhouette, burgundy and magenta colours, folds, ornamental motifs, shoes and polished digital fashion-illustration style. Do not redesign the clothing or change her proportions. Remove the entire right rear-view figure. Add a tasteful quiet warm ivory and very pale dusty-rose studio backdrop: softly shaded plaster wall with a broad subtle architectural arch or curved recess, warm ivory floor, diffuse light and gentle contact shadow beneath her shoes. Background must be light and low-contrast so every dark garment detail stands out. Maintain the original illustrative rendering, do not turn the figure into a photograph. Exactly ONE complete front figure, centered, full head/hands/hem/shoes visible, with generous clear8-10% margins. Portrait3:4 canvas, ideally1200x1600. No other people, no stray limbs, no duplicate figure, no props or furniture, no text, no labels, no logos or watermarks. Change the setting only; retain the original outfit identity exactly.",
+      "backdropColor": "#f1e7e3",
+      "provenance": "AI-refined front with studio backdrop",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "folk-02",
+      "source": "assets/products/backgrounds/folk-02-front.webp",
+      "prompt": "Use case: precise-object-edit, background replacement for a fashion ecommerce product image. The supplied image is a paired FRONT/BACK sheet. Select ONLY the LEFT FRONT woman as the edit target. Preserve that exact front woman, face, hair, pose, garment silhouette, burgundy and magenta colours, folds, ornamental motifs, shoes and polished digital fashion-illustration style. Do not redesign the clothing or change her proportions. Remove the entire right rear-view figure. Add a tasteful quiet warm ivory and very pale dusty-rose studio backdrop: softly shaded plaster wall with a broad subtle architectural arch or curved recess, warm ivory floor, diffuse light and gentle contact shadow beneath her shoes. Background must be light and low-contrast so every dark garment detail stands out. Maintain the original illustrative rendering, do not turn the figure into a photograph. Exactly ONE complete front figure, centered, full head/hands/hem/shoes visible, with generous clear8-10% margins. Portrait3:4 canvas, ideally1200x1600. No other people, no stray limbs, no duplicate figure, no props or furniture, no text, no labels, no logos or watermarks. Change the setting only; retain the original outfit identity exactly.",
+      "backdropColor": "#f1e7e3",
+      "provenance": "AI-refined front with studio backdrop",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "folk-03",
+      "source": "assets/products/backgrounds/folk-03-front.webp",
+      "prompt": "Use case: precise-object-edit, background replacement for a fashion ecommerce product image. The supplied image is a paired FRONT/BACK sheet. Select ONLY the LEFT FRONT woman as the edit target. Preserve that exact front woman, face, hair, pose, garment silhouette, burgundy and magenta colours, folds, ornamental motifs, shoes and polished digital fashion-illustration style. Do not redesign the clothing or change her proportions. Remove the entire right rear-view figure. Add a tasteful quiet warm ivory and very pale dusty-rose studio backdrop: softly shaded plaster wall with a broad subtle architectural arch or curved recess, warm ivory floor, diffuse light and gentle contact shadow beneath her shoes. Background must be light and low-contrast so every dark garment detail stands out. Maintain the original illustrative rendering, do not turn the figure into a photograph. Exactly ONE complete front figure, centered, full head/hands/hem/shoes visible, with generous clear8-10% margins. Portrait3:4 canvas, ideally1200x1600. No other people, no stray limbs, no duplicate figure, no props or furniture, no text, no labels, no logos or watermarks. Change the setting only; retain the original outfit identity exactly.",
+      "backdropColor": "#f1e7e3",
+      "provenance": "AI-refined front with studio backdrop",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "folk-04",
+      "source": "assets/products/backgrounds/folk-04-front.webp",
+      "prompt": "Use case: precise-object-edit, background replacement for a fashion ecommerce product image. The supplied image is a paired FRONT/BACK sheet. Select ONLY the LEFT FRONT woman as the edit target. Preserve that exact front woman, face, hair, pose, garment silhouette, burgundy and magenta colours, folds, ornamental motifs, shoes and polished digital fashion-illustration style. Do not redesign the clothing or change her proportions. Remove the entire right rear-view figure. Add a tasteful quiet warm ivory and very pale dusty-rose studio backdrop: softly shaded plaster wall with a broad subtle architectural arch or curved recess, warm ivory floor, diffuse light and gentle contact shadow beneath her shoes. Background must be light and low-contrast so every dark garment detail stands out. Maintain the original illustrative rendering, do not turn the figure into a photograph. Exactly ONE complete front figure, centered, full head/hands/hem/shoes visible, with generous clear8-10% margins. Portrait3:4 canvas, ideally1200x1600. No other people, no stray limbs, no duplicate figure, no props or furniture, no text, no labels, no logos or watermarks. Change the setting only; retain the original outfit identity exactly.",
+      "backdropColor": "#f1e7e3",
+      "provenance": "AI-refined front with studio backdrop",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "folk-05",
+      "source": "assets/products/backgrounds/folk-05-front.webp",
+      "prompt": "Use case: precise-object-edit, background replacement for a fashion ecommerce product image. The supplied image is a paired FRONT/BACK sheet. Select ONLY the LEFT FRONT woman as the edit target. Preserve that exact front woman, face, hair, pose, garment silhouette, burgundy and magenta colours, folds, ornamental motifs, shoes and polished digital fashion-illustration style. Do not redesign the clothing or change her proportions. Remove the entire right rear-view figure. Add a tasteful quiet warm ivory and very pale dusty-rose studio backdrop: softly shaded plaster wall with a broad subtle architectural arch or curved recess, warm ivory floor, diffuse light and gentle contact shadow beneath her shoes. Background must be light and low-contrast so every dark garment detail stands out. Maintain the original illustrative rendering, do not turn the figure into a photograph. Exactly ONE complete front figure, centered, full head/hands/hem/shoes visible, with generous clear8-10% margins. Portrait3:4 canvas, ideally1200x1600. No other people, no stray limbs, no duplicate figure, no props or furniture, no text, no labels, no logos or watermarks. Change the setting only; retain the original outfit identity exactly.",
+      "backdropColor": "#f1e7e3",
+      "provenance": "AI-refined front with studio backdrop",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      }
+    },
+    {
+      "id": "folk-06",
+      "source": "assets/products/backgrounds/folk-06-front.webp",
+      "prompt": "Use case: precise-object-edit, background replacement for a fashion ecommerce product image. The supplied image is a paired FRONT/BACK sheet. Select ONLY the LEFT FRONT woman as the edit target. Preserve that exact front woman, face, hair, pose, garment silhouette, burgundy and magenta colours, folds, ornamental motifs, shoes and polished digital fashion-illustration style. Do not redesign the clothing or change her proportions. Remove the entire right rear-view figure. Add a tasteful quiet warm ivory and very pale dusty-rose studio backdrop: softly shaded plaster wall with a broad subtle architectural arch or curved recess, warm ivory floor, diffuse light and gentle contact shadow beneath her shoes. Background must be light and low-contrast so every dark garment detail stands out. Maintain the original illustrative rendering, do not turn the figure into a photograph. Exactly ONE complete front figure, centered, full head/hands/hem/shoes visible, with generous clear8-10% margins. Portrait3:4 canvas, ideally1200x1600. No other people, no stray limbs, no duplicate figure, no props or furniture, no text, no labels, no logos or watermarks. Change the setting only; retain the original outfit identity exactly.",
+      "backdropColor": "#f1e7e3",
+      "provenance": "AI-refined front with studio backdrop",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      }
+    }
+  ]
+}

@@ -1,0 +1,2515 @@
+{
+  "version": 4,
+  "collections": [
+    {
+      "id": "ethnic",
+      "name": "The Lavender Edit",
+      "originalName": "Contemporary Ethnicwear",
+      "source": "assets/ethnic-lavender.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 933,
+      "sourceUrl": "https://www.behance.net/gallery/257480857/A-Contemporary-Ethnic-Wear-Brand-Extension",
+      "palette": [
+        [
+          "Lavender",
+          "#ad74d1"
+        ],
+        [
+          "Lilac",
+          "#d3b4e6"
+        ],
+        [
+          "Violet",
+          "#7746a8"
+        ],
+        [
+          "Ivory",
+          "#f4ebe2"
+        ]
+      ]
+    },
+    {
+      "id": "motif",
+      "name": "MotifMorph CAD",
+      "originalName": "MotifMorph CAD",
+      "source": "assets/motif-couture.webp",
+      "sourceWidth": 1200,
+      "sourceHeight": 1097,
+      "sourceUrl": "https://www.behance.net/gallery/257493093/MotifMorph-CAD",
+      "palette": [
+        [
+          "Burgundy",
+          "#75162c"
+        ],
+        [
+          "Ivory",
+          "#eee7da"
+        ],
+        [
+          "Ink",
+          "#222321"
+        ],
+        [
+          "Rose",
+          "#c85d84"
+        ]
+      ]
+    },
+    {
+      "id": "shibori",
+      "name": "Shibori Stories",
+      "originalName": "Shibori Stories",
+      "source": "assets/shibori-stories.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1400,
+      "sourceUrl": "https://www.behance.net/gallery/257496077/Shibori-Stories",
+      "palette": [
+        [
+          "Pink",
+          "#e84087"
+        ],
+        [
+          "Indigo",
+          "#285286"
+        ],
+        [
+          "Soft white",
+          "#f5e9e9"
+        ]
+      ]
+    },
+    {
+      "id": "peel",
+      "name": "Peel to Possibility",
+      "originalName": "Peel to Possibility",
+      "source": "assets/peel-to-possibility.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 933,
+      "sourceUrl": "https://www.behance.net/gallery/257525931/Peel-to-Possibility",
+      "palette": [
+        [
+          "Golden peel",
+          "#bc8a23"
+        ],
+        [
+          "Honey",
+          "#e1c373"
+        ],
+        [
+          "Natural ivory",
+          "#ede7d7"
+        ]
+      ]
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean Whispers",
+      "originalName": "Ocean Whispers",
+      "source": "assets/ocean-whispers.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 930,
+      "sourceUrl": "https://www.behance.net/gallery/257490695/Ocean-Whispers-Marine-Inspired",
+      "palette": [
+        [
+          "Ocean blue",
+          "#285074"
+        ],
+        [
+          "Aqua",
+          "#55b8c5"
+        ],
+        [
+          "Sea green",
+          "#6a9990"
+        ],
+        [
+          "Mist",
+          "#b7d3d5"
+        ]
+      ]
+    },
+    {
+      "id": "folk",
+      "name": "Folk Fusion",
+      "originalName": "Folk Fusion: Warli × Mexico",
+      "source": "assets/folk-fusion.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 700,
+      "sourceUrl": "https://www.behance.net/gallery/257480269/Folk-Fusion-Warli-Mexico-Mashup",
+      "palette": [
+        [
+          "Burgundy",
+          "#69172b"
+        ],
+        [
+          "Magenta",
+          "#af3563"
+        ],
+        [
+          "Rose pink",
+          "#d56394"
+        ]
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "ethnic-01",
+      "name": "Lavender Stripe Drape Set",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 9,
+        "y": 37,
+        "width": 448,
+        "height": 492
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 9,
+            "y": 37,
+            "width": 448,
+            "height": 492
+          },
+          "generated": false,
+          "provenance": "Original portfolio photograph"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ethnic-01-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024
+        }
+      ],
+      "originalId": "lavender-stripe-drape-set",
+      "collectionId": "ethnic",
+      "code": "MF-001",
+      "type": "Draped co-ord",
+      "description": "A lavender striped co-ord with a tied front, an open draped layer and a flowing wide-leg silhouette.",
+      "originalArtwork": {
+        "source": "assets/ethnic-individual-range.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 1050,
+        "crop": {
+          "x": 9,
+          "y": 37,
+          "width": 448,
+          "height": 492
+        },
+        "pdfPage": 88
+      },
+      "originalViews": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 9,
+            "y": 37,
+            "width": 448,
+            "height": 492
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 0,
+            "y": 100,
+            "width": 292,
+            "height": 730
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethnic-02",
+      "name": "Lavender Floral Trail Set",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 468,
+        "y": 37,
+        "width": 463,
+        "height": 492
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 468,
+            "y": 37,
+            "width": 463,
+            "height": 492
+          },
+          "generated": false,
+          "provenance": "Original portfolio photograph"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 887,
+            "y": 0,
+            "width": 887,
+            "height": 887
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ethnic-02-sheet.webp",
+          "sourceWidth": 1774,
+          "sourceHeight": 887
+        }
+      ],
+      "originalId": "lavender-floral-trail-set",
+      "collectionId": "ethnic",
+      "code": "MF-002",
+      "type": "Cutout drape set",
+      "description": "A lavender floral drape with a fitted sleeveless bodice, a sculptural waist cutout and a long, flowing silhouette.",
+      "originalArtwork": {
+        "source": "assets/ethnic-individual-range.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 1050,
+        "crop": {
+          "x": 468,
+          "y": 37,
+          "width": 463,
+          "height": 492
+        },
+        "pdfPage": 88
+      },
+      "originalViews": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 468,
+            "y": 37,
+            "width": 463,
+            "height": 492
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 240,
+            "y": 100,
+            "width": 277,
+            "height": 730
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethnic-03",
+      "name": "Lavender Longline Co-ord",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 943,
+        "y": 37,
+        "width": 447,
+        "height": 492
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 943,
+            "y": 37,
+            "width": 447,
+            "height": 492
+          },
+          "generated": false,
+          "provenance": "Original portfolio photograph"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ethnic-03-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024
+        }
+      ],
+      "originalId": "lavender-longline-coord",
+      "collectionId": "ethnic",
+      "code": "MF-003",
+      "type": "Longline co-ord",
+      "description": "A longline lavender layer worn over a cropped top and wide-leg trousers, exploring the contrast between an open jacket and fluid print.",
+      "originalArtwork": {
+        "source": "assets/ethnic-individual-range.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 1050,
+        "crop": {
+          "x": 943,
+          "y": 37,
+          "width": 447,
+          "height": 492
+        },
+        "pdfPage": 88
+      },
+      "originalViews": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 943,
+            "y": 37,
+            "width": 447,
+            "height": 492
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 454,
+            "y": 100,
+            "width": 267,
+            "height": 730
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethnic-04",
+      "name": "Lavender Pleated Cape Set",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 9,
+        "y": 535,
+        "width": 448,
+        "height": 497
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 9,
+            "y": 535,
+            "width": 448,
+            "height": 497
+          },
+          "generated": false,
+          "provenance": "Original portfolio photograph"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ethnic-04-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024
+        }
+      ],
+      "originalId": "lavender-pleated-cape-set",
+      "collectionId": "ethnic",
+      "code": "MF-004",
+      "type": "Cape & trouser set",
+      "description": "A voluminous lavender cape layer and printed wide-leg trousers, bringing generous sleeves and soft folds together.",
+      "originalArtwork": {
+        "source": "assets/ethnic-individual-range.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 1050,
+        "crop": {
+          "x": 9,
+          "y": 535,
+          "width": 448,
+          "height": 497
+        },
+        "pdfPage": 88
+      },
+      "originalViews": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 9,
+            "y": 535,
+            "width": 448,
+            "height": 497
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 625,
+            "y": 100,
+            "width": 287,
+            "height": 730
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethnic-05",
+      "name": "Lavender Asymmetric Sari Set",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 468,
+        "y": 535,
+        "width": 463,
+        "height": 497
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 468,
+            "y": 535,
+            "width": 463,
+            "height": 497
+          },
+          "generated": false,
+          "provenance": "Original portfolio photograph"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ethnic-05-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024
+        }
+      ],
+      "originalId": "lavender-asymmetric-sari-set",
+      "collectionId": "ethnic",
+      "code": "MF-005",
+      "type": "Asymmetric drape set",
+      "description": "A lavender floral look built around an asymmetric crop top and a sweeping draped lower silhouette.",
+      "originalArtwork": {
+        "source": "assets/ethnic-individual-range.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 1050,
+        "crop": {
+          "x": 468,
+          "y": 535,
+          "width": 463,
+          "height": 497
+        },
+        "pdfPage": 88
+      },
+      "originalViews": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 468,
+            "y": 535,
+            "width": 463,
+            "height": 497
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 840,
+            "y": 100,
+            "width": 280,
+            "height": 730
+          }
+        }
+      ]
+    },
+    {
+      "id": "ethnic-06",
+      "name": "Lavender Sculpted Sleeve Dress",
+      "collection": "Contemporary Ethnic",
+      "category": "women",
+      "source": "assets/ethnic-individual-range.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1050,
+      "pdfPage": 88,
+      "crop": {
+        "x": 943,
+        "y": 535,
+        "width": 447,
+        "height": 497
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 943,
+            "y": 535,
+            "width": 447,
+            "height": 497
+          },
+          "generated": false,
+          "provenance": "Original portfolio photograph"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ethnic-06-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024
+        }
+      ],
+      "originalId": "lavender-sculpted-sleeve-dress",
+      "collectionId": "ethnic",
+      "code": "MF-006",
+      "type": "Sculptural occasionwear",
+      "description": "A statement lavender design pairing sculpted sleeves with an asymmetric, layered skirt.",
+      "originalArtwork": {
+        "source": "assets/ethnic-individual-range.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 1050,
+        "crop": {
+          "x": 943,
+          "y": 535,
+          "width": 447,
+          "height": 497
+        },
+        "pdfPage": 88
+      },
+      "originalViews": [
+        {
+          "label": "Individual study",
+          "crop": {
+            "x": 943,
+            "y": 535,
+            "width": 447,
+            "height": 497
+          }
+        },
+        {
+          "label": "Collection look",
+          "source": "assets/ethnic-lavender.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "pdfPage": 89,
+          "crop": {
+            "x": 970,
+            "y": 100,
+            "width": 430,
+            "height": 730
+          }
+        }
+      ]
+    },
+    {
+      "id": "motif-01",
+      "name": "Ivory Wrap & Dhoti Set",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/products/backgrounds/motif-01-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 45,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/motif-01-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#eee8e0",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 615,
+            "y": 0,
+            "width": 560,
+            "height": 1150
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false,
+          "source": "assets/motif-monochrome.webp",
+          "sourceWidth": 1200,
+          "sourceHeight": 1150,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "ivory-wrap-dhoti-set",
+      "collectionId": "motif",
+      "code": "MF-007",
+      "type": "Wrap jacket & dhoti trousers",
+      "description": "An ivory wrap jacket with a black geometric border, styled with black dhoti trousers. The front and back show a single complete design.",
+      "originalArtwork": {
+        "source": "assets/motif-monochrome.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1150,
+        "crop": {
+          "x": 25,
+          "y": 0,
+          "width": 560,
+          "height": 1150
+        },
+        "pdfPage": 45
+      },
+      "originalViews": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 25,
+            "y": 0,
+            "width": 560,
+            "height": 1150
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 615,
+            "y": 0,
+            "width": 560,
+            "height": 1150
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 25,
+          "y": 0,
+          "width": 560,
+          "height": 1150
+        },
+        "provenance": "Original portfolio artwork",
+        "generated": false,
+        "source": "assets/motif-monochrome.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1150,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#eee8e0"
+    },
+    {
+      "id": "motif-02",
+      "name": "Burgundy Motif Cape Set",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/products/backgrounds/motif-02-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 47,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/motif-02-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#f1e5e3",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 615,
+            "y": 0,
+            "width": 550,
+            "height": 1150
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false,
+          "source": "assets/motif-burgundy.webp",
+          "sourceWidth": 1200,
+          "sourceHeight": 1150,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "burgundy-motif-cape-set",
+      "collectionId": "motif",
+      "code": "MF-008",
+      "type": "Cape jacket & wide-leg trousers",
+      "description": "A burgundy repeating motif covers an ivory statement jacket, balanced with flowing cream trousers.",
+      "originalArtwork": {
+        "source": "assets/motif-burgundy.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1150,
+        "crop": {
+          "x": 55,
+          "y": 0,
+          "width": 520,
+          "height": 1150
+        },
+        "pdfPage": 47
+      },
+      "originalViews": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 55,
+            "y": 0,
+            "width": 520,
+            "height": 1150
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 615,
+            "y": 0,
+            "width": 550,
+            "height": 1150
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 55,
+          "y": 0,
+          "width": 520,
+          "height": 1150
+        },
+        "provenance": "Original portfolio artwork",
+        "generated": false,
+        "source": "assets/motif-burgundy.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1150,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#f1e5e3"
+    },
+    {
+      "id": "motif-03",
+      "name": "Monochrome Bomber Drape Set",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/products/backgrounds/motif-03-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 49,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/motif-03-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#eee8e0",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 610,
+            "y": 0,
+            "width": 530,
+            "height": 1097
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false,
+          "source": "assets/motif-bomber.webp",
+          "sourceWidth": 1200,
+          "sourceHeight": 1097,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "monochrome-bomber-drape-set",
+      "collectionId": "motif",
+      "code": "MF-009",
+      "type": "Bomber & draped skirt",
+      "description": "A black-and-ivory printed bomber meets an asymmetric draped skirt. Volume in the sleeves contrasts with the gathered lower silhouette.",
+      "originalArtwork": {
+        "source": "assets/motif-bomber.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1097,
+        "crop": {
+          "x": 60,
+          "y": 0,
+          "width": 535,
+          "height": 1097
+        },
+        "pdfPage": 49
+      },
+      "originalViews": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 60,
+            "y": 0,
+            "width": 535,
+            "height": 1097
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 610,
+            "y": 0,
+            "width": 530,
+            "height": 1097
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 60,
+          "y": 0,
+          "width": 535,
+          "height": 1097
+        },
+        "provenance": "Original portfolio artwork",
+        "generated": false,
+        "source": "assets/motif-bomber.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1097,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#eee8e0"
+    },
+    {
+      "id": "motif-04",
+      "name": "Rose Motif Cape Set",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/products/backgrounds/motif-04-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 51,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/motif-04-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#f1e5e3",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 610,
+            "y": 0,
+            "width": 570,
+            "height": 1097
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false,
+          "source": "assets/motif-rose.webp",
+          "sourceWidth": 1200,
+          "sourceHeight": 1097,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "rose-motif-cape-set",
+      "collectionId": "motif",
+      "code": "MF-010",
+      "type": "Printed cape & palazzo set",
+      "description": "Rose ornamental motifs run across a generous cape jacket and the borders of wide-leg ivory trousers.",
+      "originalArtwork": {
+        "source": "assets/motif-rose.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1097,
+        "crop": {
+          "x": 12,
+          "y": 0,
+          "width": 570,
+          "height": 1097
+        },
+        "pdfPage": 51
+      },
+      "originalViews": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 12,
+            "y": 0,
+            "width": 570,
+            "height": 1097
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 610,
+            "y": 0,
+            "width": 570,
+            "height": 1097
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 12,
+          "y": 0,
+          "width": 570,
+          "height": 1097
+        },
+        "provenance": "Original portfolio artwork",
+        "generated": false,
+        "source": "assets/motif-rose.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1097,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#f1e5e3"
+    },
+    {
+      "id": "motif-05",
+      "name": "Ivory Noir Draped Gown",
+      "collection": "MotifMorph CAD",
+      "category": "women",
+      "source": "assets/products/backgrounds/motif-05-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 53,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/motif-05-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#eee8e0",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 610,
+            "y": 0,
+            "width": 590,
+            "height": 1097
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false,
+          "source": "assets/motif-couture.webp",
+          "sourceWidth": 1200,
+          "sourceHeight": 1097,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "ivory-noir-draped-gown",
+      "collectionId": "motif",
+      "code": "MF-011",
+      "type": "Draped gown & cropped jacket",
+      "description": "An ivory draped gown and black ornamental cropped jacket create a study in contrast, gathered fabric and sculptural sleeves.",
+      "originalArtwork": {
+        "source": "assets/motif-couture.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1097,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 590,
+          "height": 1097
+        },
+        "pdfPage": 53
+      },
+      "originalViews": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 590,
+            "height": 1097
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 610,
+            "y": 0,
+            "width": 590,
+            "height": 1097
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 590,
+          "height": 1097
+        },
+        "provenance": "Original portfolio artwork",
+        "generated": false,
+        "source": "assets/motif-couture.webp",
+        "sourceWidth": 1200,
+        "sourceHeight": 1097,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#eee8e0"
+    },
+    {
+      "id": "shibori-01",
+      "name": "Shibori Halter Drape Dress",
+      "collection": "Shibori Stories",
+      "category": "women",
+      "source": "assets/shibori-stories.webp",
+      "sourceWidth": 1400,
+      "sourceHeight": 1400,
+      "pdfPage": 41,
+      "crop": {
+        "x": 700,
+        "y": 0,
+        "width": 700,
+        "height": 1400
+      },
+      "views": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 700,
+            "y": 0,
+            "width": 700,
+            "height": 1400
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 700,
+            "height": 1400
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        }
+      ],
+      "originalId": "shibori-halter-drape-dress",
+      "collectionId": "shibori",
+      "code": "MF-012",
+      "type": "Halter dress",
+      "description": "Pink, indigo and white meet in an open-back halter dress with a fluid asymmetric hem. Front and back belong to the same Shibori study."
+    },
+    {
+      "id": "peel-01",
+      "name": "Golden Peel Cape & Drape Skirt",
+      "collection": "Peel to Possibility",
+      "category": "women",
+      "source": "assets/products/backgrounds/peel-01-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 27,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/peel-01-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#f2ebdd",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 430,
+            "y": 0,
+            "width": 300,
+            "height": 933
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false,
+          "source": "assets/peel-to-possibility.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "backdropColor": "#fff"
+        },
+        {
+          "label": "Technical drawings",
+          "crop": {
+            "x": 733,
+            "y": 112,
+            "width": 667,
+            "height": 800
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false,
+          "source": "assets/peel-to-possibility.webp",
+          "sourceWidth": 1400,
+          "sourceHeight": 933,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "golden-peel-cape-skirt",
+      "collectionId": "peel",
+      "code": "MF-013",
+      "type": "Experimental cape & skirt",
+      "description": "A golden cape and asymmetric draped skirt from the orange-peel bioplastic material exploration. Front, back and technical drawings describe one design.",
+      "originalArtwork": {
+        "source": "assets/peel-to-possibility.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 933,
+        "crop": {
+          "x": 30,
+          "y": 0,
+          "width": 405,
+          "height": 933
+        },
+        "pdfPage": 27
+      },
+      "originalViews": [
+        {
+          "label": "Front",
+          "crop": {
+            "x": 30,
+            "y": 0,
+            "width": 405,
+            "height": 933
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 430,
+            "y": 0,
+            "width": 300,
+            "height": 933
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        },
+        {
+          "label": "Technical drawings",
+          "crop": {
+            "x": 733,
+            "y": 112,
+            "width": 667,
+            "height": 800
+          },
+          "provenance": "Original portfolio artwork",
+          "generated": false
+        }
+      ],
+      "preBackdropFront": {
+        "source": "assets/products/peel-01-front.webp",
+        "sourceWidth": 1024,
+        "sourceHeight": 1536,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 1536
+        },
+        "label": "Front",
+        "generated": true,
+        "generatedKind": "front",
+        "provenance": "AI-refined front · based on the original artwork",
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#f2ebdd"
+    },
+    {
+      "id": "ocean-01",
+      "name": "Tide Ruffle Wrap Set",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/products/backgrounds/ocean-01-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 76,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/ocean-01-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#e9f1ef",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ocean-01-sheet.webp",
+          "sourceWidth": 1539,
+          "sourceHeight": 1022,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "tide-ruffle-wrap-set",
+      "collectionId": "ocean",
+      "code": "MF-014",
+      "type": "Girls’ wrap co-ord",
+      "description": "A playful blue wrap top and layered skirt create a sea-inspired casualwear look with ruffles and a tied waist.",
+      "originalArtwork": {
+        "source": "assets/ocean-whispers.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 930,
+        "crop": {
+          "x": 0,
+          "y": 112,
+          "width": 251,
+          "height": 805
+        },
+        "pdfPage": 76
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 0,
+            "y": 112,
+            "width": 251,
+            "height": 805
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 769.5,
+          "height": 1022
+        },
+        "provenance": "AI-refined front · based on the original artwork",
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/ocean-01-sheet.webp",
+        "sourceWidth": 1539,
+        "sourceHeight": 1022,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#e9f1ef"
+    },
+    {
+      "id": "ocean-02",
+      "name": "Seafoam Pocket Co-ord",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/products/backgrounds/ocean-02-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 76,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/ocean-02-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#e9f1ef",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ocean-02-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "seafoam-pocket-coord",
+      "collectionId": "ocean",
+      "code": "MF-015",
+      "type": "Girls’ top & balloon trousers",
+      "description": "A blue botanical-motif top is paired with relaxed, pocketed balloon trousers in a sea-green shade.",
+      "originalArtwork": {
+        "source": "assets/ocean-whispers.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 930,
+        "crop": {
+          "x": 190,
+          "y": 112,
+          "width": 253,
+          "height": 805
+        },
+        "pdfPage": 76
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 190,
+            "y": 112,
+            "width": 253,
+            "height": 805
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "provenance": "AI-refined front · based on the original artwork",
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/ocean-02-sheet.webp",
+        "sourceWidth": 1536,
+        "sourceHeight": 1024,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#e9f1ef"
+    },
+    {
+      "id": "ocean-03",
+      "name": "Coral Cascade Dress",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/products/backgrounds/ocean-03-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 76,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/ocean-03-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#e9f1ef",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ocean-03-sheet.webp",
+          "sourceWidth": 1539,
+          "sourceHeight": 1022,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "coral-cascade-dress",
+      "collectionId": "ocean",
+      "code": "MF-016",
+      "type": "Girls’ layered dress",
+      "description": "A cascading blue dress with marine-inspired motifs and a layered skirt brings flowing underwater forms into girls’ casualwear.",
+      "originalArtwork": {
+        "source": "assets/ocean-whispers.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 930,
+        "crop": {
+          "x": 422,
+          "y": 112,
+          "width": 283,
+          "height": 805
+        },
+        "pdfPage": 76
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 422,
+            "y": 112,
+            "width": 283,
+            "height": 805
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 769.5,
+          "height": 1022
+        },
+        "provenance": "AI-refined front · based on the original artwork",
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/ocean-03-sheet.webp",
+        "sourceWidth": 1539,
+        "sourceHeight": 1022,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#e9f1ef"
+    },
+    {
+      "id": "ocean-04",
+      "name": "Sea Spiral Balloon Set",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/products/backgrounds/ocean-04-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 76,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/ocean-04-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#e9f1ef",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ocean-04-sheet.webp",
+          "sourceWidth": 1539,
+          "sourceHeight": 1022,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "sea-spiral-balloon-set",
+      "collectionId": "ocean",
+      "code": "MF-017",
+      "type": "Girls’ balloon-sleeve set",
+      "description": "A sea-green casualwear study with spiral motifs, voluminous sleeves and a softly gathered shorts silhouette.",
+      "originalArtwork": {
+        "source": "assets/ocean-whispers.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 930,
+        "crop": {
+          "x": 650,
+          "y": 112,
+          "width": 252,
+          "height": 805
+        },
+        "pdfPage": 76
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 650,
+            "y": 112,
+            "width": 252,
+            "height": 805
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 769.5,
+          "height": 1022
+        },
+        "provenance": "AI-refined front · based on the original artwork",
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/ocean-04-sheet.webp",
+        "sourceWidth": 1539,
+        "sourceHeight": 1022,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#e9f1ef"
+    },
+    {
+      "id": "ocean-05",
+      "name": "Ocean Wave Palazzo Set",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/products/backgrounds/ocean-05-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 76,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/ocean-05-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#e9f1ef",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ocean-05-sheet.webp",
+          "sourceWidth": 1539,
+          "sourceHeight": 1022,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "ocean-wave-palazzo-set",
+      "collectionId": "ocean",
+      "code": "MF-018",
+      "type": "Girls’ wide-leg co-ord",
+      "description": "An aqua cape-like top meets wide-leg blue trousers, with flowing lines and sea-inspired details.",
+      "originalArtwork": {
+        "source": "assets/ocean-whispers.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 930,
+        "crop": {
+          "x": 841,
+          "y": 112,
+          "width": 323,
+          "height": 805
+        },
+        "pdfPage": 76
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 841,
+            "y": 112,
+            "width": 323,
+            "height": 805
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 769.5,
+          "height": 1022
+        },
+        "provenance": "AI-refined front · based on the original artwork",
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/ocean-05-sheet.webp",
+        "sourceWidth": 1539,
+        "sourceHeight": 1022,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#e9f1ef"
+    },
+    {
+      "id": "ocean-06",
+      "name": "Starfish Wrap Set",
+      "collection": "Ocean Whispers",
+      "category": "kids",
+      "source": "assets/products/backgrounds/ocean-06-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 76,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/ocean-06-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#e9f1ef",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 769.5,
+            "y": 0,
+            "width": 769.5,
+            "height": 1022
+          },
+          "provenance": "AI-generated back concept",
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/ocean-06-sheet.webp",
+          "sourceWidth": 1539,
+          "sourceHeight": 1022,
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "starfish-wrap-set",
+      "collectionId": "ocean",
+      "code": "MF-019",
+      "type": "Girls’ wrap-skirt set",
+      "description": "A wavy blue top and asymmetrical wrap skirt combine marine colours and small star details.",
+      "originalArtwork": {
+        "source": "assets/ocean-whispers.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 930,
+        "crop": {
+          "x": 1127,
+          "y": 112,
+          "width": 273,
+          "height": 805
+        },
+        "pdfPage": 76
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 1127,
+            "y": 112,
+            "width": 273,
+            "height": 805
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 769.5,
+          "height": 1022
+        },
+        "provenance": "AI-refined front · based on the original artwork",
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/ocean-06-sheet.webp",
+        "sourceWidth": 1539,
+        "sourceHeight": 1022,
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#e9f1ef"
+    },
+    {
+      "id": "folk-01",
+      "name": "Warli Bloom Jacket Set",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/products/backgrounds/folk-01-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 103,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/folk-01-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#f1e7e3",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/folk-01-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024,
+          "provenance": "AI-generated back concept",
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "warli-bloom-jacket-set",
+      "collectionId": "folk",
+      "code": "MF-020",
+      "type": "Jacket & draped skirt",
+      "description": "A burgundy statement jacket and magenta draped skirt bring Warli-inspired motifs into a contemporary layered look.",
+      "originalArtwork": {
+        "source": "assets/folk-fusion.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 700,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 255,
+          "height": 700
+        },
+        "pdfPage": 103
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 255,
+            "height": 700
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/folk-01-sheet.webp",
+        "sourceWidth": 1536,
+        "sourceHeight": 1024,
+        "provenance": "AI-refined front · based on the original artwork",
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#f1e7e3"
+    },
+    {
+      "id": "folk-02",
+      "name": "Folk Leaf Shirt Dress",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/products/backgrounds/folk-02-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 103,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/folk-02-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#f1e7e3",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/folk-02-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024,
+          "provenance": "AI-generated back concept",
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "folk-leaf-shirt-dress",
+      "collectionId": "folk",
+      "code": "MF-021",
+      "type": "Printed shirt dress",
+      "description": "A long, two-tone shirt dress with an asymmetric hem and cultural motifs, from the Warli × Mexico exploration.",
+      "originalArtwork": {
+        "source": "assets/folk-fusion.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 700,
+        "crop": {
+          "x": 239,
+          "y": 0,
+          "width": 257,
+          "height": 700
+        },
+        "pdfPage": 103
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 239,
+            "y": 0,
+            "width": 257,
+            "height": 700
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/folk-02-sheet.webp",
+        "sourceWidth": 1536,
+        "sourceHeight": 1024,
+        "provenance": "AI-refined front · based on the original artwork",
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#f1e7e3"
+    },
+    {
+      "id": "folk-03",
+      "name": "Tribal Motif Dhoti Set",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/products/backgrounds/folk-03-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 103,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/folk-03-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#f1e7e3",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/folk-03-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024,
+          "provenance": "AI-generated back concept",
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "tribal-motif-dhoti-set",
+      "collectionId": "folk",
+      "code": "MF-022",
+      "type": "Dhoti co-ord",
+      "description": "A layered burgundy top and magenta dhoti trousers pair sculptural volume with small cultural motifs.",
+      "originalArtwork": {
+        "source": "assets/folk-fusion.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 700,
+        "crop": {
+          "x": 473,
+          "y": 0,
+          "width": 260,
+          "height": 700
+        },
+        "pdfPage": 103
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 473,
+            "y": 0,
+            "width": 260,
+            "height": 700
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/folk-03-sheet.webp",
+        "sourceWidth": 1536,
+        "sourceHeight": 1024,
+        "provenance": "AI-refined front · based on the original artwork",
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#f1e7e3"
+    },
+    {
+      "id": "folk-04",
+      "name": "Sun Motif Drape Dress",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/products/backgrounds/folk-04-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 103,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/folk-04-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#f1e7e3",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/folk-04-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024,
+          "provenance": "AI-generated back concept",
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "sun-motif-drape-dress",
+      "collectionId": "folk",
+      "code": "MF-023",
+      "type": "Asymmetric drape dress",
+      "description": "A generous magenta drape dress with sun and botanical motifs, shaped by an asymmetric hem and broad sleeves.",
+      "originalArtwork": {
+        "source": "assets/folk-fusion.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 700,
+        "crop": {
+          "x": 711,
+          "y": 0,
+          "width": 263,
+          "height": 700
+        },
+        "pdfPage": 103
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 711,
+            "y": 0,
+            "width": 263,
+            "height": 700
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/folk-04-sheet.webp",
+        "sourceWidth": 1536,
+        "sourceHeight": 1024,
+        "provenance": "AI-refined front · based on the original artwork",
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#f1e7e3"
+    },
+    {
+      "id": "folk-05",
+      "name": "Warli Wrap Culotte Set",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/products/backgrounds/folk-05-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 103,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/folk-05-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#f1e7e3",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/folk-05-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024,
+          "provenance": "AI-generated back concept",
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "warli-wrap-culotte-set",
+      "collectionId": "folk",
+      "code": "MF-024",
+      "type": "Wrap top & culottes",
+      "description": "A diagonal magenta wrap top is paired with burgundy culottes, using bold blocks of colour and cultural motifs.",
+      "originalArtwork": {
+        "source": "assets/folk-fusion.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 700,
+        "crop": {
+          "x": 924,
+          "y": 0,
+          "width": 264,
+          "height": 700
+        },
+        "pdfPage": 103
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 924,
+            "y": 0,
+            "width": 264,
+            "height": 700
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/folk-05-sheet.webp",
+        "sourceWidth": 1536,
+        "sourceHeight": 1024,
+        "provenance": "AI-refined front · based on the original artwork",
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#f1e7e3"
+    },
+    {
+      "id": "folk-06",
+      "name": "Folk Wave Cape Set",
+      "collection": "Folk Fusion",
+      "category": "women",
+      "source": "assets/products/backgrounds/folk-06-front.webp",
+      "sourceWidth": 1086,
+      "sourceHeight": 1448,
+      "pdfPage": 103,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1086,
+        "height": 1448
+      },
+      "views": [
+        {
+          "source": "assets/products/backgrounds/folk-06-front.webp",
+          "sourceWidth": 1086,
+          "sourceHeight": 1448,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 1086,
+            "height": 1448
+          },
+          "backdropColor": "#f1e7e3",
+          "label": "Front",
+          "generated": true,
+          "generatedKind": "front",
+          "provenance": "AI-refined front with studio backdrop"
+        },
+        {
+          "label": "Back",
+          "crop": {
+            "x": 768,
+            "y": 0,
+            "width": 768,
+            "height": 1024
+          },
+          "generated": true,
+          "generatedKind": "back",
+          "source": "assets/products/folk-06-sheet.webp",
+          "sourceWidth": 1536,
+          "sourceHeight": 1024,
+          "provenance": "AI-generated back concept",
+          "backdropColor": "#fff"
+        }
+      ],
+      "originalId": "folk-wave-cape-set",
+      "collectionId": "folk",
+      "code": "MF-025",
+      "type": "Cape & wide-leg set",
+      "description": "A flowing magenta cape top and burgundy wide-leg trousers close the Folk Fusion collection with generous movement.",
+      "originalArtwork": {
+        "source": "assets/folk-fusion.webp",
+        "sourceWidth": 1400,
+        "sourceHeight": 700,
+        "crop": {
+          "x": 1164,
+          "y": 0,
+          "width": 236,
+          "height": 700
+        },
+        "pdfPage": 103
+      },
+      "originalViews": [
+        {
+          "label": "Design",
+          "crop": {
+            "x": 1164,
+            "y": 0,
+            "width": 236,
+            "height": 700
+          }
+        }
+      ],
+      "preBackdropFront": {
+        "label": "Front",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "generated": true,
+        "generatedKind": "front",
+        "source": "assets/products/folk-06-sheet.webp",
+        "sourceWidth": 1536,
+        "sourceHeight": 1024,
+        "provenance": "AI-refined front · based on the original artwork",
+        "backdropColor": "#fff"
+      },
+      "backdropColor": "#f1e7e3"
+    }
+  ]
+}
