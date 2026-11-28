@@ -403,46 +403,9 @@ async function loadCatalog() {
 loadCatalog();
 
 function initialiseHomepageMotion() {
-  const intro = document.querySelector('#brand-intro');
   const scene = document.querySelector('.hero-scene');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
-  let introPlayed = false;
-  let introExitTimer;
-  let introHideTimer;
-  const introKey = 'moments-ishita-intro-v1';
-  try { introPlayed = sessionStorage.getItem(introKey) === 'seen'; } catch { /* Optional session decoration. */ }
-
-  function finishIntro() {
-    clearTimeout(introExitTimer);
-    clearTimeout(introHideTimer);
-    if (intro) {intro.hidden = true;intro.classList.remove('is-leaving');}
-    document.documentElement.classList.add('intro-complete');
-  }
-
-  function maybePlayIntro() {
-    const onHomepage = ['', '#home', '#main'].includes(location.hash);
-    const sharedDesign = new URLSearchParams(location.search).has('design');
-    if (!intro || reducedMotion.matches || introPlayed || !onHomepage || sharedDesign || dialog.open) {
-      finishIntro();
-      return;
-    }
-    introPlayed = true;
-    try {sessionStorage.setItem(introKey, 'seen');} catch { /* An in-memory flag still prevents repeats during navigation. */ }
-    document.documentElement.classList.remove('intro-complete');
-    intro.hidden = false;
-    intro.classList.remove('is-leaving');
-    introExitTimer = setTimeout(() => intro.classList.add('is-leaving'), 700);
-    introHideTimer = setTimeout(finishIntro, 950);
-  }
-
-  maybePlayIntro();
-  window.addEventListener('hashchange', maybePlayIntro);
-  reducedMotion.addEventListener('change', () => {if (reducedMotion.matches) finishIntro();});
-  // An intro must never obscure keyboard use or delay a visitor's first action.
-  document.addEventListener('keydown', () => {if (intro && !intro.hidden) finishIntro();});
-  document.addEventListener('pointerdown', () => {if (intro && !intro.hidden) finishIntro();}, {passive:true});
-
   if (!scene) return;
   let frame;
   const resetDepth = () => {
